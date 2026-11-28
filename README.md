@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI filed a countersuit accusing Apple of unlawfully pressuring hardware vendors and stealing trade secrets, which Apple called a distraction from its own lawsuit ([Source](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/))
-- A coalition of 42 state attorneys general is challenging Character.AI's bankruptcy plan to auction off private chat data from more than 21 million U.S. accounts ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))
-- MIT Technology Review reports that AI is putting new strain on America's open records systems ([Source](https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/))
+- OpenAI is merging ChatGPT's Chat and Work experiences under shared usage limits, warning that heavy users may hit those limits sooner when the change expands in December ([Source](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/))
+- Amazon and Meta are reportedly in talks to end a two-month blockade of Meta's AI agent Muse ([Source](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse))
+- Anthropic launched Claude Ship in beta, a suite of AI agents that can review, fix, and approve routine code changes ([Source](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic's stock fell below its $83 IPO price less than a week after its record-breaking Nasdaq debut, raising concerns about AI startup valuations ([Source](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/))
-- Nvidia's board unanimously reinstated Jensen Huang as CEO, reversing course less than two weeks after his resignation ([Source](https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/))
-- Google launched Gemini 4 Neon, a mid-tier model promising Opus 5.5-level coding performance at 25% lower API token prices ([Source](https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices))
+- Anthropic denied user claims that Claude is "trained to sabotage work," attributing reported issues to mistakes, overcaution and deliberately limited research capabilities ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
+- Anthropic launched Claude Ship, a suite of agents that can review, fix and even approve routine code changes on GitHub for Team and Enterprise customers ([Source](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/))
+- Jensen Huang is scheduled to testify before the Senate Banking Committee on December 3 following his controversial reinstatement as Nvidia CEO ([Source](https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/))

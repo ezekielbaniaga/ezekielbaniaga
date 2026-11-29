@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down on December 31 after investors canceled a planned funding round, and is urging users to download their code and data ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
-- Forty-two state attorneys general are fighting Character.AI's bankruptcy plan to auction off private chat data from more than 21 million U.S. accounts, including 2.1 million registered to minors ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))
-- New York Gov. Kathy Hochul signed a bill banning the manufacture, distribution and sale of AI chatbot toys in the state for five years, making New York the second state after California to ban them ([Source](https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/))
+- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, is shutting down at the end of December after investors canceled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
+- Anthropic's stock fell as low as $76, below its $83 IPO price, less than a week after debuting on Nasdaq at $111.50, a worrying sign for how public investors value AI startups ([Source](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/))
+- Nvidia's board unanimously reinstated Jensen Huang as CEO about 11 days after his resignation, even as Congress, California's attorney general and the SEC continue probing alleged GPU smuggling to China via customer Megaspeed ([Source](https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/))

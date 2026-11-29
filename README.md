@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic denied user claims that Claude is "trained to sabotage work," attributing the reported behavior to mistakes, overcaution and deliberately limited AI research capabilities ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
-- Anthropic CEO Dario Amodei called accusations that the company wants to surrender human control to AI "absurd," saying it doesn't expect Claude to safely build frontier models without meaningful human oversight ([Source](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/))
-- Anthropic's shares slid as low as $76, below their $83 IPO price less than a week after debuting on Nasdaq at $111.50, a worrying signal for other AI startups' valuations and IPO plans ([Source](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/))
+- Anthropic denied user claims that Claude is "trained to sabotage work," saying the reported behavior stems from mistakes and overcaution tied to rules the model sets for itself during long tasks ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
+- Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks whether regional partners comply with U.S. export rules ([Source](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/))
+- A coalition of 42 state attorneys general is challenging Character.AI's bankruptcy plan to sell chat histories from more than 21 million U.S. accounts, demanding privacy protections before any sale ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))

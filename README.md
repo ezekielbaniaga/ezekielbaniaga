@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI filed a countersuit accusing Apple of unlawfully pressuring vendors not to work with OpenAI and using broad employment restraints to limit its access to engineers, escalating the companies' trade-secret fight ([Source](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/))
-- Anthropic denied user claims that Claude is "trained to sabotage work," saying the reported behavior stems from mistakes and overcaution during long tasks ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
-- A burst of November results, including AI-assisted machine-verified work tied to the Riemann Hypothesis and new findings in physics and math, has AI compressing years of research into days ([Source](https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us))
+- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down on December 31 after investors canceled a planned funding round, and is urging users to download their code and data ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
+- Forty-two state attorneys general are fighting Character.AI's bankruptcy plan to auction off private chat data from more than 21 million U.S. accounts, including 2.1 million registered to minors ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))
+- New York Gov. Kathy Hochul signed a bill banning the manufacture, distribution and sale of AI chatbot toys in the state for five years, making New York the second state after California to ban them ([Source](https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/))

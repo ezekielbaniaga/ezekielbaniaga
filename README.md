@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI is merging ChatGPT's Chat and Work experiences under shared usage limits, warning that heavy users may hit those limits sooner when the change expands in December ([Source](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/))
-- Amazon and Meta are reportedly in talks to end a two-month blockade of Meta's AI agent Muse ([Source](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse))
-- Anthropic launched Claude Ship in beta, a suite of AI agents that can review, fix, and approve routine code changes ([Source](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/))
+- Anthropic's stock fell below its $83 IPO price less than a week after its record-breaking Nasdaq debut, raising concerns about AI startup valuations ([Source](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/))
+- Nvidia's board unanimously reinstated Jensen Huang as CEO, reversing course less than two weeks after his resignation ([Source](https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/))
+- Google launched Gemini 4 Neon, a mid-tier model promising Opus 5.5-level coding performance at 25% lower API token prices ([Source](https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices))

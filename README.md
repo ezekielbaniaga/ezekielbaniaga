@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic denied user claims that Claude is "trained to sabotage work," saying the reported behavior stems from mistakes and overcaution tied to rules the model sets for itself during long tasks ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
-- Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks whether regional partners comply with U.S. export rules ([Source](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/))
-- A coalition of 42 state attorneys general is challenging Character.AI's bankruptcy plan to sell chat histories from more than 21 million U.S. accounts, demanding privacy protections before any sale ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))
+- OpenAI filed a countersuit accusing Apple of unlawfully pressuring vendors not to work with OpenAI and using broad employment restraints to limit its access to engineers, escalating the companies' trade-secret fight ([Source](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/))
+- Anthropic denied user claims that Claude is "trained to sabotage work," saying the reported behavior stems from mistakes and overcaution during long tasks ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
+- A burst of November results, including AI-assisted machine-verified work tied to the Riemann Hypothesis and new findings in physics and math, has AI compressing years of research into days ([Source](https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us))

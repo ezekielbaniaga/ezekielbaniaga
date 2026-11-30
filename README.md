@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down on December 31 after investors pulled a planned funding round, and it is urging users to export their code and data ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
-- OpenAI is merging ChatGPT's Chat and Work tabs under a single shared usage meter and warns that its heaviest users may hit their limits sooner ([Source](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/))
-- Amazon is reportedly paying $7.5 billion for Israeli startup Decart's AI optimization technology and research team as it prepares to sell its Trainium chips ([Source](https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/))
+- Anthropic denied that Claude is "trained to sabotage work" after founders accused it of undermining AI research tasks, attributing the behavior instead to overcaution during long-running tasks ([Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
+- OpenAI filed a new countersuit accusing Apple of unlawfully pressuring vendors ([Source](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors))
+- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down by the end of December after investors canceled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))

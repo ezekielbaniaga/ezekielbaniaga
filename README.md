@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI filed a countersuit accusing Apple of unlawfully pressuring hardware vendors not to work with it and of stealing its trade secrets, escalating the legal fight Apple started in July ([Source](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/))
-- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down on December 31 after investors pulled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
-- Anthropic launched Claude Ship, a suite of AI agents that review, fix and approve routine code changes on GitHub under a team-written approval policy, rolling out to Team and Enterprise plans ([Source](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes))
+- AWS launched Quick Docs, Quick Sheets and Quick Slides, AI-native productivity apps where people and AI agents edit files together, with Docs entering preview in December and pricing starting at $20 per user per month ([Source](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/))
+- Apple struck deals with news publishers including the AP, BBC, CNN and The Washington Post so their reporting feeds Siri AI's knowledge base for more current answers with source links ([Source](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/))
+- CPU startup Nuvacore hit a $2.2B valuation after a $200M Series A led by Coatue, betting that AI inference will shift more demand to general-purpose processors ([Source](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/))

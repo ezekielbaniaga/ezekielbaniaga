@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AWS launched Quick Docs, Quick Sheets and Quick Slides, AI-native productivity apps where people and AI agents edit files together, with Docs entering preview in December and pricing starting at $20 per user per month ([Source](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/))
-- Apple struck deals with news publishers including the AP, BBC, CNN and The Washington Post so their reporting feeds Siri AI's knowledge base for more current answers with source links ([Source](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/))
-- CPU startup Nuvacore hit a $2.2B valuation after a $200M Series A led by Coatue, betting that AI inference will shift more demand to general-purpose processors ([Source](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/))
+- Anthropic delayed pretraining of its next AI model by at least six weeks to strengthen security and alignment, while Dario Amodei called for laws requiring government or third-party testing of frontier models ([Source](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/))
+- Google backtracked on a controversial policy by separating users' search history settings from permission to use that data for AI training, following criticism from consumer advocates ([Source](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/))
+- Rocket, an Indian vibe-coding rival to Lovable and Replit, is shutting down on December 31 and urged users to download their code and data ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down))

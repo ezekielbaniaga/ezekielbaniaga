@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI is merging ChatGPT's Chat and Work experiences under a single usage meter, warning that a small fraction of its heaviest users may hit limits sooner ahead of a broader December rollout ([Source](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work))
-- Amazon is acquiring Decart's AI optimization technology and team in a reported $7.5B deal as it prepares to sell its Trainium chips as an Nvidia competitor ([Source](https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/))
+- OpenAI filed a countersuit accusing Apple of unlawfully pressuring hardware vendors not to work with it and of stealing its trade secrets, escalating the legal fight Apple started in July ([Source](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/))
 - Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down on December 31 after investors pulled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
+- Anthropic launched Claude Ship, a suite of AI agents that review, fix and approve routine code changes on GitHub under a team-written approval policy, rolling out to Team and Enterprise plans ([Source](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes))

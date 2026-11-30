@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic delayed pretraining of its next AI model by at least six weeks to strengthen security and alignment, while Dario Amodei called for laws requiring government or third-party testing of frontier models ([Source](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/))
-- Google backtracked on a controversial policy by separating users' search history settings from permission to use that data for AI training, following criticism from consumer advocates ([Source](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/))
-- Rocket, an Indian vibe-coding rival to Lovable and Replit, is shutting down on December 31 and urged users to download their code and data ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down))
+- OpenAI's Sam Altman and Greg Brockman echoed Anthropic's call to limit the pace of superintelligence development, but unlike Dario Amodei they proposed no mechanisms to enforce those limits ([Source](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/))
+- Amazon Web Services announced AI-native Quick Docs, Quick Sheets, and Quick Slides to challenge Microsoft and Google, with Quick Docs entering preview in December and the other two following in January 2027 ([Source](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/))
+- The UK government said a cyberattack on its benefits and pensions department was "an attack enabled by AI tools," citing the speed and nature of the activity ([Source](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/))

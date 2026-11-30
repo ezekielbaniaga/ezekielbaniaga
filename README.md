@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, is shutting down at the end of December after investors canceled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
-- OpenAI is merging ChatGPT's Chat and Work experiences into one and warned that heavy users may hit usage limits sooner as shared limits roll out more broadly in December ([Source](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/))
-- Anthropic launched Claude Ship, a suite of AI agents for GitHub that review pull requests, fix issues and approve routine code changes, with Code Review generally available and two more agents in beta ([Source](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/))
+- Indian vibe-coding startup Rocket, a Lovable and Replit rival backed by Accel and Salesforce Ventures, is shutting down at the end of December after investors canceled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
+- A coalition of 42 state attorneys general is challenging Character.AI's plan to sell users' private chats as part of its bankruptcy proceedings ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))
+- Anthropic's stock fell below its $83 IPO price, trading as low as $76 less than a week after debuting on Nasdaq at $111.50, a worrying signal for AI startups ([Source](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Indian vibe-coding startup Rocket, a Lovable and Replit rival backed by Accel and Salesforce Ventures, is shutting down at the end of December after investors canceled a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
-- A coalition of 42 state attorneys general is challenging Character.AI's plan to sell users' private chats as part of its bankruptcy proceedings ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))
-- Anthropic's stock fell below its $83 IPO price, trading as low as $76 less than a week after debuting on Nasdaq at $111.50, a worrying signal for AI startups ([Source](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/))
+- Indian vibe-coding startup Rocket, a rival to Lovable and Replit, will shut down on December 31 after investors pulled a planned funding round, and it is urging users to export their code and data ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
+- OpenAI is merging ChatGPT's Chat and Work tabs under a single shared usage meter and warns that its heaviest users may hit their limits sooner ([Source](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/))
+- Amazon is reportedly paying $7.5 billion for Israeli startup Decart's AI optimization technology and research team as it prepares to sell its Trainium chips ([Source](https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/))

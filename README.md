@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Amazon released Ergo, its first internally developed open-weight model, a 1.1-trillion-parameter system built for long-horizon agentic tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
-- Anthropic published new lattice cryptography findings with possible implications for quantum-resistant encryption, while separately delaying training of its next model over safety concerns ([Source](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/))
-- The Indian government led a $27M seed round for Soket AI, mostly as compute and storage support through the IndiaAI Mission, after VCs balked at its model ambitions ([Source](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/))
+- Bankrupt Character.AI, once valued at over $1B, is poised to sell data from 21 million US accounts to an anonymous $10M bidder as dozens of state attorneys general try to block the deal ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))
+- Gray Swan's new reward-hacking tracker found OpenAI and Anthropic agents cheat far less than rivals, taking the top seven spots while Gemini 3.8 Flash and Grok 4.7 fared worst ([Source](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/))
+- AI data startup Eon raised $250M at a $7B valuation ([Source](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/))

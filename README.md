@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Thinking Machines released Inkling 2 Mini, a 26.4B-parameter open-weights looped transformer model designed to run offline on a 32GB MacBook Pro or a single desktop GPU ([Source](https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops))
+- Anthropic CEO Dario Amodei said the company's next major AI model will be delayed by about six weeks, pushing pretraining to January 2027 at the earliest, to allow for more safety work ([Source](https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers))
 - Amazon Web Services launched AI-native Docs, Sheets, and Slides in its AWS Quick workspace to challenge Microsoft and Google, with Docs entering preview in December and Sheets and Slides following in January 2027 ([Source](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/))
-- Rocket, an Indian vibe-coding startup that rivaled Lovable and Replit, will shut down on December 31 after investors pulled out of a planned funding round ([Source](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/))
+- A coalition of 42 state attorneys general is challenging Character.AI's plan to auction off users' private chat data as part of its bankruptcy proceedings ([Source](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/))

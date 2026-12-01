@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched Gemini 4 Neon on the paid Gemini API, claiming Opus 5.5-level coding performance at 25% lower token prices of $3 per million input and $15 per million output tokens ([Source](https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices))
-- Canada may take some public web services offline after detecting hackers inside the networks of several government departments in what are described as AI-powered attacks ([Source](https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/))
-- Nvidia CEO Jensen Huang defended the company's China chip strategy in congressional testimony, arguing US restrictions could help Huawei build scale, and denied violating export controls ([Source](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/))
+- Amazon released Ergo, its first internally developed open-weight model, a 1.1-trillion-parameter system built for long-horizon agentic tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
+- Anthropic published new lattice cryptography findings with possible implications for quantum-resistant encryption, while separately delaying training of its next model over safety concerns ([Source](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/))
+- The Indian government led a $27M seed round for Soket AI, mostly as compute and storage support through the IndiaAI Mission, after VCs balked at its model ambitions ([Source](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/))

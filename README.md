@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Amazon released Ergo, its first open-weight model, a 1.1-trillion-parameter system built for long-horizon agent tasks that lets enterprises keep prompts and data away from proprietary model makers ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
-- India's government led a $27M seed round for Soket AI after VCs balked, backing the startup's 26.3B-parameter Eka-1 model whose weights are on Hugging Face ([Source](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/))
-- KERNEL raised a $60M Series B led by Lightspeed at a $600M valuation to build browser infrastructure that lets AI agents use the internet ([Source](https://venturebeat.com/business/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet))
+- Bankrupt Character.AI, once valued at over $1B, is poised to sell data from 21 million US accounts for $10M to an anonymous bidder as 42 state attorneys general try to block the deal ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))
+- Anthropic launched a dedicated Claude app for Apple Watch that lets users talk to the assistant from their wrist on every plan, including the free tier ([Source](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/))
+- SpaceX is planning a Texas data center for space-optimized GPUs, and hitting Musk's 1 GW-per-year orbital compute target would mean launching roughly $19B of chips into space annually ([Source](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year))

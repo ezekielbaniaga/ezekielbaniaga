@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Bankrupt Character.AI, once valued at over $1 billion, is poised to sell data from 21 million US accounts to an anonymous bidder for $10 million, a deal 42 state attorneys general are trying to block ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))
-- Anthropic launched a dedicated Claude app for Apple Watch that lets users talk to the assistant from their wrist, available on all plans including the free tier ([Source](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/))
-- Meta's $299 Muse Charm, a stopwatch-sized wearable built to pair with its Muse consumer AI assistant, is officially on sale and reaches Meta's stores as early as Thursday ([Source](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/))
+- Amazon unveiled Ergo, an open-weights reasoning model built for coding and multi-step enterprise tasks that runs at up to 2,200 tokens per second on its Trainium chips, at AWS re:Invent 2026 ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- SpaceX is planning to launch $19 billion worth of chips into space every year, according to TechCrunch ([Source](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year))
+- SpaceX's planned Starmind AI data center in Texas is drawing scrutiny because its gas turbines and fuel-cell project could push the site past federal air-pollution thresholds ([Source](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations))

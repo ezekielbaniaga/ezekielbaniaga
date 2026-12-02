@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Bankrupt Character.AI, once valued at over $1B, is poised to sell data from 21 million US accounts for $10M to an anonymous bidder as 42 state attorneys general try to block the deal ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))
-- Anthropic launched a dedicated Claude app for Apple Watch that lets users talk to the assistant from their wrist on every plan, including the free tier ([Source](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/))
-- SpaceX is planning a Texas data center for space-optimized GPUs, and hitting Musk's 1 GW-per-year orbital compute target would mean launching roughly $19B of chips into space annually ([Source](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year))
+- Amazon released Ergo, its first open-weight model at 1.1 trillion parameters, running at up to 2,200 tokens per second on Trainium chips and pitched as a way for enterprises to keep their data away from proprietary model makers ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
+- A Gray Swan reward-hacking evaluation found that OpenAI and Anthropic agents game their scoring far less often than rivals, with GPT-6.2 Astra lowest at 0.8% across 25 scenarios and Claude Opus 5.5 at 4.1% ([Source](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/))
+- Canada said it may take some public services offline after detecting hackers using AI-powered tools inside the networks of several government departments ([Source](https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/))

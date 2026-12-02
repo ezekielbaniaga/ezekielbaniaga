@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI is rolling out its Dots agent, which runs tasks on its own virtual computer and connects to more than 10,000 plugins, to ChatGPT Plus subscribers, including users in the EEA, UK and Switzerland ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- OpenAI is rolling out its Dots agent, which runs tasks on its own virtual computer and connects to more than 10,000 plugins like Slack, Gmail and Instacart, to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
 - AWS and Anthropic announced at re:Invent that enterprise customers will be able to run Claude in their own data centers for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
-- Bankrupt Character.AI, once valued at over $1 billion, is poised to sell data from 21 million US user accounts for $10 million to an anonymous bidder as dozens of state attorneys general try to block the deal ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))
+- Amazon released Ergo, its first internally developed open-weight model, a 1.1 trillion-parameter system built for long-horizon tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))

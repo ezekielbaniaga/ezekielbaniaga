@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI is rolling out its Dots agent, which runs tasks on its own virtual computer and connects to more than 10,000 plugins like Slack, Gmail and Instacart, to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
-- AWS and Anthropic announced at re:Invent that enterprise customers will be able to run Claude in their own data centers for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
-- Amazon released Ergo, its first internally developed open-weight model, a 1.1 trillion-parameter system built for long-horizon tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
+- Senator Bernie Sanders declared AI a "national emergency" on the Senate floor and urged Congress to pass legislation pausing advanced AI and banning superintelligence ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- Google unveiled Gemini 4 Live and Gemini 4 Live Translate, real-time multimodal audio models rolling out across its apps, APIs and upcoming smart glasses at roughly a third the price of rival voice models ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Instagram will limit the reach of realistic AI-generated content that isn't properly disclosed ([Source](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/))

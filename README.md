@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Amazon unveiled Ergo, an open-weights reasoning model built for coding and multi-step enterprise tasks that runs at up to 2,200 tokens per second on its Trainium chips, at AWS re:Invent 2026 ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
-- SpaceX is planning to launch $19 billion worth of chips into space every year, according to TechCrunch ([Source](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year))
-- SpaceX's planned Starmind AI data center in Texas is drawing scrutiny because its gas turbines and fuel-cell project could push the site past federal air-pollution thresholds ([Source](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations))
+- OpenAI is rolling out its Dots agent, which runs tasks on its own virtual computer and connects to more than 10,000 plugins, to ChatGPT Plus subscribers, including users in the EEA, UK and Switzerland ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- AWS and Anthropic announced at re:Invent that enterprise customers will be able to run Claude in their own data centers for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
+- Bankrupt Character.AI, once valued at over $1 billion, is poised to sell data from 21 million US user accounts for $10 million to an anonymous bidder as dozens of state attorneys general try to block the deal ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))

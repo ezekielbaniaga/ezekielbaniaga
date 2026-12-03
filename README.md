@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Amazon unveiled Ergo at re:Invent, its first open-weights model: a 1.1-trillion-parameter reasoning model that runs at up to 2,200 tokens per second on Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
-- Google launched Gemini 4 Live and Gemini 4 Live Translate, real-time audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by about 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- Sen. Bernie Sanders declared AI a "national emergency" on the Senate floor and called on Congress to pass legislation pausing advanced AI and banning superintelligence ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- AWS and Anthropic announced that enterprises will be able to run Claude in their own data centers on-premises for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
+- OpenAI reversed its cutoff of Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build, the renamed Cursor ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))

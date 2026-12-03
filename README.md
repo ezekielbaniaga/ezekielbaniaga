@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Sen. Bernie Sanders declared AI a "national emergency" on the Senate floor and called on Congress to pass legislation pausing advanced AI and banning superintelligence ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
-- AWS and Anthropic announced that enterprises will be able to run Claude in their own data centers on-premises for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
-- OpenAI reversed its cutoff of Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build, the renamed Cursor ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))
+- Google launched Gemini 4 Live and Gemini 4 Live Translate across its consumer, developer and hardware platforms, pricing its voice models about 3x below ElevenLabs and OpenAI's flagship offerings ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures ([Source](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/))
+- Reliance's Jio and Accenture are forming a $480 million joint venture to build AI products that automate enterprise operations in the U.S. and Europe ([Source](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/))

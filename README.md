@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched Gemini 4 Live and Gemini 4 Live Translate across its consumer, developer and hardware platforms, pricing its voice models about 3x below ElevenLabs and OpenAI's flagship offerings ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures ([Source](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/))
-- Reliance's Jio and Accenture are forming a $480 million joint venture to build AI products that automate enterprise operations in the U.S. and Europe ([Source](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/))
+- Amazon released Ergo, its first open-weight AI model, a 1.1 trillion-parameter model built for long-horizon agent tasks that runs at up to 2,200 tokens per second on its Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- AWS is making Anthropic's Claude available on-premises for the first time, letting enterprise customers run the model in their own data centers ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
+- Sen. Bernie Sanders declared AI a "national emergency" on the Senate floor and called on Congress to pass legislation pausing advanced AI development ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))

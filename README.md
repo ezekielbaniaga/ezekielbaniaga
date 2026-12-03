@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Amazon released Ergo, its first open-weight AI model, a 1.1 trillion-parameter model built for long-horizon agent tasks that runs at up to 2,200 tokens per second on its Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
-- AWS is making Anthropic's Claude available on-premises for the first time, letting enterprise customers run the model in their own data centers ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
-- Sen. Bernie Sanders declared AI a "national emergency" on the Senate floor and called on Congress to pass legislation pausing advanced AI development ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- Automattic, amid a reorganization marked by executive departures and layoffs, acquired Miles, an AI design agent for building WordPress sites ([Source](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/))
+- OpenAI rolled out its Dots agent, which can run tasks on its own virtual computer, to ChatGPT Plus subscribers as ChatGPT reached 1.2 billion weekly active users ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- Instagram will limit the reach of realistic AI-generated images that are not labeled as AI, while Facebook is changing its AI-creator labels ([Source](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/))

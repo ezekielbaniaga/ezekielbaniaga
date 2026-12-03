@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AWS announced at re:Invent that enterprise customers will be able to run Anthropic's Claude in their own data centers on-premises for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
-- Perplexity published a post-mortem on fending off a week-long attack by an autonomous AI hacker trying to steal tokens, with at least two other companies targeted similarly ([Source](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/))
-- Senator Bernie Sanders declared AI a "national emergency" on the Senate floor and urged Congress to act to "prevent a catastrophe for humanity" ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- Amazon unveiled Ergo at re:Invent, its first open-weights model: a 1.1-trillion-parameter reasoning model that runs at up to 2,200 tokens per second on Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- Google launched Gemini 4 Live and Gemini 4 Live Translate, real-time audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by about 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))

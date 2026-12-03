@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Senator Bernie Sanders declared AI a "national emergency" on the Senate floor and called on Congress to slow AI development to "prevent a catastrophe for humanity" ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
-- Google unveiled Gemini 4 Live and Live Translate, real-time voice models priced about 3x below ElevenLabs and OpenAI's flagship voice models ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- AI legal startup Manifest bought the New York immigration law firm DiRaimondo & Schroeder, possibly kicking off a wave of AI-driven law firm roll-ups ([Source](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend))
+- MiniMax unveiled M4, a 2.74-trillion-parameter frontier model optimized for non-Nvidia chips, available first via paid API with open weights promised later ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))
+- AWS announced at re:Invent that enterprise customers will be able to run Anthropic's Claude in their own data centers for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time))
+- OpenAI reversed its planned cutoff of Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build with stronger usage protections ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))

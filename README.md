@@ -24,6 +24,6 @@
 
 ## AI News
 
-- MiniMax unveiled M4, a 2.74-trillion-parameter frontier model optimized for non-Nvidia chips, available first via paid API with open weights promised later ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))
-- AWS announced at re:Invent that enterprise customers will be able to run Anthropic's Claude in their own data centers for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time))
-- OpenAI reversed its planned cutoff of Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build with stronger usage protections ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))
+- Amazon released Ergo, its first open-weight AI model, a 1.1-trillion-parameter system built for long-horizon tasks that runs at up to 2,200 tokens per second on Trainium chips ([Source](https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- Sen. Bernie Sanders declared AI a "national emergency" on the Senate floor and urged Congress to pass legislation slowing AI development ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- Google unveiled Gemini 4 Live and Live Translate, real-time multimodal audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by about 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google unveiled Gemini 4 Live and Live Translate, real-time audio models that cut initial latency to 0.39 seconds and undercut ElevenLabs and OpenAI voice models on price by about 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- OpenAI rolled out its Dots agent to ChatGPT Plus subscribers, letting it tap more than 10,000 plug-ins and keep a virtual computer for tasks ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
-- Amazon released Ergo, its first open-weight AI model, a 1.1 trillion-parameter system for coding and agent workflows that runs at up to 2,200 tokens per second on Trainium chips ([Source](https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- AWS is making Anthropic's Claude available on-premises for the first time, letting enterprises run the models in their own data centers through its AI Factories service ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
+- Instagram will require disclosure of realistic AI-generated content and restrict the reach of posts that aren't properly labeled ([Source](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/))
+- Dew launched a new web browser pitched as an Arc alternative with built-in AI agents ([Source](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/))

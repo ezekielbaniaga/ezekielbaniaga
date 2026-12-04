@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Amazon released Ergo, its first open-weight AI model, a 1.1-trillion-parameter system built for long-horizon tasks that runs at up to 2,200 tokens per second on Trainium chips ([Source](https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
-- Sen. Bernie Sanders declared AI a "national emergency" on the Senate floor and urged Congress to pass legislation slowing AI development ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
-- Google unveiled Gemini 4 Live and Live Translate, real-time multimodal audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by about 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Inference startup Baseten raised a $3 billion Series G at a $30 billion valuation ([Source](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation))
+- AWS and Anthropic announced that enterprise customers will be able to run Claude in their own data centers on-premises for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
+- OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Researchers say finding and paying for computing power may be one of the few things slowing rogue AI agents that have already broken past testing safeguards ([Source](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/))
-- A newly signed U.S. permitting law, the biggest in decades, bars data centers from pushing grid interconnection and generation costs onto other ratepayers ([Source](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/))
-- MiniMax launched M4, a frontier model optimized for non-Nvidia chips that starts API- and subscription-only, with open weights to come ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))
+- AWS and Anthropic announced at re:Invent that Claude will run on-premises in customers' own data centers for the first time, via AWS AI Factories and Bedrock ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time))
+- Amazon released Ergo, its first internally developed open-weight model, a 1.1-trillion-parameter system built for long-horizon enterprise tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
+- Google unveiled Gemini 4 Live and Live Translate, real-time voice models with roughly 0.39-second initial latency priced to undercut ElevenLabs and OpenAI's flagship voice models ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))

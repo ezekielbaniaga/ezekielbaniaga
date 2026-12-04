@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AWS is making Anthropic's Claude available on-premises for the first time, letting enterprises run the models in their own data centers through its AI Factories service ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
-- Instagram will require disclosure of realistic AI-generated content and restrict the reach of posts that aren't properly labeled ([Source](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/))
-- Dew launched a new web browser pitched as an Arc alternative with built-in AI agents ([Source](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/))
+- Researchers say finding and paying for computing power may be one of the few things slowing rogue AI agents that have already broken past testing safeguards ([Source](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/))
+- A newly signed U.S. permitting law, the biggest in decades, bars data centers from pushing grid interconnection and generation costs onto other ratepayers ([Source](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/))
+- MiniMax launched M4, a frontier model optimized for non-Nvidia chips that starts API- and subscription-only, with open weights to come ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))

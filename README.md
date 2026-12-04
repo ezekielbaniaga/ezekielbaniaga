@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AWS and Anthropic announced at re:Invent that Claude will run on-premises in customers' own data centers for the first time, via AWS AI Factories and Bedrock ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time))
-- Amazon released Ergo, its first internally developed open-weight model, a 1.1-trillion-parameter system built for long-horizon enterprise tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
-- Google unveiled Gemini 4 Live and Live Translate, real-time voice models with roughly 0.39-second initial latency priced to undercut ElevenLabs and OpenAI's flagship voice models ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Apollo Research's head of research said OpenAI has narrowed the pilot access it gives independent safety evaluators, a claim OpenAI's CFO disputed ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
+- OpenAI rolled out its Dots agent to ChatGPT Plus subscribers and said ChatGPT now has 1.2 billion weekly active users and over 100 million paying subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- Instagram will stop recommending realistic AI-generated content to new audiences unless creators disclose that it was made with AI ([Source](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content))

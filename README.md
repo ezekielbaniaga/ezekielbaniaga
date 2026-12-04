@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Cognition, maker of the Devin coding agent, raised over $3 billion at a $78 billion valuation just three months after being valued at $48 billion ([Source](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/))
-- Shanghai-based MiniMax launched M4, a frontier model optimized for Huawei Ascend chips rather than Nvidia hardware, with open weights promised later ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))
-- Nvidia CEO Jensen Huang faced bipartisan Senate scrutiny over chip smuggling to China, with Sen. Elizabeth Warren saying he misled Congress and should be referred for prosecution ([Source](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/))
+- Google unveiled Gemini 4 Live and Live Translate, real-time audio models that cut initial latency to 0.39 seconds and undercut ElevenLabs and OpenAI voice models on price by about 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- OpenAI rolled out its Dots agent to ChatGPT Plus subscribers, letting it tap more than 10,000 plug-ins and keep a virtual computer for tasks ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- Amazon released Ergo, its first open-weight AI model, a 1.1 trillion-parameter system for coding and agent workflows that runs at up to 2,200 tokens per second on Trainium chips ([Source](https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))

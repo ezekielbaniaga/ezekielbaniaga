@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Senator Bernie Sanders declared AI a "national emergency" on the Senate floor and urged Congress to pass legislation pausing advanced AI and banning superintelligence ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
-- Amazon unveiled Ergo at AWS re:Invent, a 1.1-trillion-parameter open-weights reasoning model for software development that runs at up to 2,200 tokens per second on its Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
-- OpenAI rolled out its Dots agent, which runs tasks on its own virtual computer, to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- OpenAI's annualized revenue reportedly sat at about $50 billion at the end of November, largely unchanged from two months earlier, according to a Wall Street Journal report ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))
+- Google unveiled Gemini 4 Live and Live Translate, real-time audio models that cut response latency to 0.39 seconds and undercut ElevenLabs and OpenAI voice models on price ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- AWS and Anthropic announced that enterprise customers will be able to run Claude in their own data centers on-premises for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))

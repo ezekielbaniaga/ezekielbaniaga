@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI's annualized revenue reportedly sat at about $50 billion at the end of November, largely unchanged from two months earlier, according to a Wall Street Journal report ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))
-- Google unveiled Gemini 4 Live and Live Translate, real-time audio models that cut response latency to 0.39 seconds and undercut ElevenLabs and OpenAI voice models on price ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- AWS and Anthropic announced that enterprise customers will be able to run Claude in their own data centers on-premises for the first time ([Source](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/))
+- Apollo Research's head of research says OpenAI is restricting the scope of its independent safety evaluations, limiting access to just one part of one model's training ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
+- Alibaba released Qwen4-35B-A3B, a fast, cheap Apache 2.0 open-weight model that activates only 3 billion parameters per token and can run locally on standard laptops ([Source](https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops))
+- MiniMax unveiled M4, a 2.74-trillion-parameter Mixture-of-Experts frontier model optimized for non-Nvidia chips, with open weights promised later ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))

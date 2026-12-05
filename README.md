@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Apollo Research's head of research said OpenAI has narrowed the pilot access it gives independent safety evaluators, a claim OpenAI's CFO disputed ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
-- OpenAI rolled out its Dots agent to ChatGPT Plus subscribers and said ChatGPT now has 1.2 billion weekly active users and over 100 million paying subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
-- Instagram will stop recommending realistic AI-generated content to new audiences unless creators disclose that it was made with AI ([Source](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content))
+- OpenAI's annualized revenue reportedly reached about $50 billion by the end of November, roughly flat from two months earlier, according to the Wall Street Journal ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))
+- An Apollo Research executive said OpenAI is not delivering the access it promised independent safety evaluators in its pilot program, a characterization OpenAI disputed ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
+- Google launched the Gemini 4 Live and Live Translate real-time voice models, cutting initial audio latency to 0.39 seconds and undercutting rival voice models on price ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))

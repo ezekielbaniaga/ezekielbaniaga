@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI's annualized revenue reportedly hovered around $50 billion at the end of November, though growth fell short of the company's projections ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))
-- Google unveiled Gemini 4 Live and Live Translate, real-time audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by roughly 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- Sen. Bernie Sanders declared AI a "national emergency" and called on Congress to pass legislation to "prevent a catastrophe for humanity" ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- YouTube said it will cut fully AI-generated music tracks out of subscription payouts to artists, though it will not remove them from the platform ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
+- An Apollo Research executive said OpenAI is restricting access for independent safety evaluators, a characterization OpenAI disputes ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
+- AI inference startup Baseten raised a $3 billion Series G at a $30 billion valuation, led by Sands Capital and Altimeter Capital ([Source](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation))

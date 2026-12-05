@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI's annualized revenue reportedly reached about $50 billion by the end of November, roughly flat from two months earlier, according to the Wall Street Journal ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))
-- An Apollo Research executive said OpenAI is not delivering the access it promised independent safety evaluators in its pilot program, a characterization OpenAI disputed ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
-- Google launched the Gemini 4 Live and Live Translate real-time voice models, cutting initial audio latency to 0.39 seconds and undercutting rival voice models on price ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Senator Bernie Sanders declared AI a "national emergency" on the Senate floor and urged Congress to pass legislation pausing advanced AI and banning superintelligence ([Source](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/))
+- Amazon unveiled Ergo at AWS re:Invent, a 1.1-trillion-parameter open-weights reasoning model for software development that runs at up to 2,200 tokens per second on its Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- OpenAI rolled out its Dots agent, which runs tasks on its own virtual computer, to ChatGPT Plus subscribers ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))

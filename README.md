@@ -24,6 +24,6 @@
 
 ## AI News
 
+- OpenAI and Anthropic issued a joint statement saying newly reported cryptography weaknesses flagged in an NSA advisory are not an immediate threat, after crypto markets sold off on fears of AI-driven attacks ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
 - YouTube said it will cut fully AI-generated music tracks out of subscription payouts to artists, though it will not remove them from the platform ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
-- An Apollo Research executive said OpenAI is restricting access for independent safety evaluators, a characterization OpenAI disputes ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
-- AI inference startup Baseten raised a $3 billion Series G at a $30 billion valuation, led by Sands Capital and Altimeter Capital ([Source](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation))
+- OpenAI reportedly reached about $50 billion in annualized revenue by the end of November, though growth fell short of its projections for the quarter ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))

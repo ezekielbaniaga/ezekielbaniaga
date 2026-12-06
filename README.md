@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities that alarmed federal security agencies "aren't an immediate threat" to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
-- YouTube says it will exclude "fully AI" music tracks when paying out subscription revenue to artists ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
-- Pangram's CEO said its AI-text detector should "not pretend" to be infallible after a dispute over a LessWrong post it flagged ([Source](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/))
+- Vibe-coding startup Anything is shutting down its AI app builder, disabling its editor on December 11 and ending hosting on January 4, 2027, just a year after reaching a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
+- Pangram's CEO said its AI-text detector should "not pretend" to be infallible, admitting mixed human/AI text is an area with "a lot of room to improve" ([Source](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/))
+- OpenAI and Anthropic issued a joint statement saying newly found cryptography vulnerabilities "aren't an immediate threat" to the public and that they have limited access to the findings ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI and Anthropic issued a joint statement saying newly discovered AI-found cryptography weaknesses lie in long-standing math and aren't an immediate threat to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
-- YouTube says it will exclude "fully AI" music tracks from subscription revenue payouts to artists, though it isn't removing AI-generated music outright ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
-- Bankrupt Character.AI, once valued at over $1B, is poised to sell data from 21 million US accounts for $10M to an anonymous bidder despite objections from 42 attorneys general ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))
+- Senator Elizabeth Warren says Nvidia CEO Jensen Huang "demonstrably lied to Congress" about chips reaching China and should be referred for prosecution after a combative Senate Banking Committee hearing ([Source](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/))
+- Shanghai-based MiniMax unveiled MiniMax M4, a 2.74-trillion-parameter Mixture-of-Experts frontier model optimized for non-Nvidia chips, with open weights to follow ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))
+- OpenAI reversed its plan to cut off Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build (formerly Cursor) with tighter usage protections ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))

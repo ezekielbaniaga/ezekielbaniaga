@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Alibaba released Qwen4-35B-A3B, a small, fast, Apache 2.0 open-weights model that ranks highly for its size and can run locally on standard laptops ([Source](https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops))
-- OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers, letting it book tables, order groceries and draft emails on users' behalf ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
-- Amazon released Ergo, its first open-weight model, a 1.1 trillion-parameter model built for long-horizon enterprise tasks ([Source](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/))
+- OpenAI and Anthropic issued a joint statement saying newly discovered AI-found cryptography weaknesses lie in long-standing math and aren't an immediate threat to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
+- YouTube says it will exclude "fully AI" music tracks from subscription revenue payouts to artists, though it isn't removing AI-generated music outright ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
+- Bankrupt Character.AI, once valued at over $1B, is poised to sell data from 21 million US accounts for $10M to an anonymous bidder despite objections from 42 attorneys general ([Source](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/))

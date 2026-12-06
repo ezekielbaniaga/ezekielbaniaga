@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Senator Elizabeth Warren says Nvidia CEO Jensen Huang "demonstrably lied to Congress" about chips reaching China and should be referred for prosecution after a combative Senate Banking Committee hearing ([Source](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/))
-- Shanghai-based MiniMax unveiled MiniMax M4, a 2.74-trillion-parameter Mixture-of-Experts frontier model optimized for non-Nvidia chips, with open weights to follow ([Source](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come))
-- OpenAI reversed its plan to cut off Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build (formerly Cursor) with tighter usage protections ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))
+- OpenAI and Anthropic issued a joint statement saying newly reported cryptography vulnerabilities that alarmed federal security agencies "aren't an immediate threat" to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
+- YouTube says it will exclude "fully AI" music tracks when paying out subscription revenue to artists ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
+- Pangram's CEO said its AI-text detector should "not pretend" to be infallible after a dispute over a LessWrong post it flagged ([Source](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/))

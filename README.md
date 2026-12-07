@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Vibe-coding startup Anything is shutting down its AI app builder, disabling its editor on December 11 and ending hosting on January 4, 2027, just a year after reaching a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
-- Pangram's CEO said its AI-text detector should "not pretend" to be infallible, admitting mixed human/AI text is an area with "a lot of room to improve" ([Source](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/))
-- OpenAI and Anthropic issued a joint statement saying newly found cryptography vulnerabilities "aren't an immediate threat" to the public and that they have limited access to the findings ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
+- YouTube says it will exclude "fully AI" music tracks from its subscription revenue payouts to artists ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
+- Google unveiled its Gemini 4 Live and Live Translate real-time audio models, cutting latency to about 0.39 seconds and undercutting ElevenLabs and OpenAI voice pricing by roughly 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers, as it says ChatGPT now has 1.2 billion weekly active users ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))

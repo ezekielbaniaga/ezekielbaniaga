@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Attorney General Todd Blanche said there is no evidence Nvidia violated criminal laws, pushing back on Sen. Elizabeth Warren's claim that Jensen Huang lied to Congress and should be prosecuted ([Source](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes))
-- YouTube will exclude "fully AI" music from subscription revenue payouts and is launching a tool for artists to find and request removal of songs that simulate their voice ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
-- OpenAI reversed its planned cutoff of Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build with stronger usage protections ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))
+- OpenAI and Anthropic issued a joint statement saying newly disclosed cryptography vulnerabilities that alarmed federal security agencies "aren't an immediate threat" to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
+- Vibe-coding startup Anything is shutting down its AI app builder and pointing users to Replit, just a year after reaching a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
+- OpenAI reportedly hit about $50B in annualized revenue by the end of November, though its growth fell short of quarterly projections ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))

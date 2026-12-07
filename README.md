@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI chief scientist Jakub Pachocki is pushing for coordinated limits among rival AI labs to slow development, warning that his biggest fear is an AI arms race ([Source](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/))
-- Cohere released Transcribe 2, an updated version of its open-source transcription model, alongside a new nano version ([Source](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/))
-- OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing it had no legal duty to alert law enforcement, after a judge rejected its bid to seal ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
+- Google launched Gemini 4 Live and Live Translate, real-time voice models it says cut audio latency to 0.39 seconds while undercutting ElevenLabs and OpenAI's flagship voice models on price by 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Vibe-coding startup Anything is shutting down its AI app builder just over a year after raising at a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
+- OpenAI and Anthropic issued a joint statement saying newly discovered cryptography vulnerabilities "aren't an immediate threat" to the public, following an NSA-led advisory urging a move to post-quantum cryptography ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))

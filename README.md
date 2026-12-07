@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Vibe-coding startup Anything is shutting down its AI app builder just over a year after raising money at a $100 million valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
-- OpenAI and Anthropic issued a joint statement saying newly found AI-related cryptography vulnerabilities "aren't an immediate threat" to the public, after a federal security agency warned about AI's impact on encryption ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
-- An Apollo Research executive said OpenAI is restricting access for independent evaluators and falling short of its pilot-program promises, a characterization OpenAI disputes ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
+- Attorney General Todd Blanche said there is no evidence Nvidia violated criminal laws, pushing back on Sen. Elizabeth Warren's claim that Jensen Huang lied to Congress and should be prosecuted ([Source](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes))
+- YouTube will exclude "fully AI" music from subscription revenue payouts and is launching a tool for artists to find and request removal of songs that simulate their voice ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
+- OpenAI reversed its planned cutoff of Cursor after striking a new deal with SpaceX that keeps its models available in Grok Build with stronger usage protections ([Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/))

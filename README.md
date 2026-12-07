@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI and Anthropic issued a joint statement saying newly disclosed cryptography vulnerabilities that alarmed federal security agencies "aren't an immediate threat" to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
 - Vibe-coding startup Anything is shutting down its AI app builder and pointing users to Replit, just a year after reaching a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
-- OpenAI reportedly hit about $50B in annualized revenue by the end of November, though its growth fell short of quarterly projections ([Source](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/))
+- OpenAI and Anthropic issued a joint statement saying newly disclosed cryptography vulnerabilities that alarmed federal security agencies "aren't an immediate threat" to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
+- Apollo Research says OpenAI has restricted its access as an independent safety evaluator during a pilot program, a claim OpenAI's head of research calls a mischaracterization ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))

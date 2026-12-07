@@ -24,6 +24,6 @@
 
 ## AI News
 
-- YouTube says it will exclude "fully AI" music tracks from its subscription revenue payouts to artists ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
-- Google unveiled its Gemini 4 Live and Live Translate real-time audio models, cutting latency to about 0.39 seconds and undercutting ElevenLabs and OpenAI voice pricing by roughly 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
-- OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers, as it says ChatGPT now has 1.2 billion weekly active users ([Source](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/))
+- Vibe-coding startup Anything is shutting down its AI app builder just over a year after raising money at a $100 million valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
+- OpenAI and Anthropic issued a joint statement saying newly found AI-related cryptography vulnerabilities "aren't an immediate threat" to the public, after a federal security agency warned about AI's impact on encryption ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
+- An Apollo Research executive said OpenAI is restricting access for independent evaluators and falling short of its pilot-program promises, a characterization OpenAI disputes ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))

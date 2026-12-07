@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Vibe-coding startup Anything is shutting down its AI app builder and pointing users to Replit, just a year after reaching a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
-- OpenAI and Anthropic issued a joint statement saying newly disclosed cryptography vulnerabilities that alarmed federal security agencies "aren't an immediate threat" to the public ([Source](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/))
-- Apollo Research says OpenAI has restricted its access as an independent safety evaluator during a pilot program, a claim OpenAI's head of research calls a mischaracterization ([Source](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/))
+- OpenAI chief scientist Jakub Pachocki is pushing for coordinated limits among rival AI labs to slow development, warning that his biggest fear is an AI arms race ([Source](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/))
+- Cohere released Transcribe 2, an updated version of its open-source transcription model, alongside a new nano version ([Source](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/))
+- OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing it had no legal duty to alert law enforcement, after a judge rejected its bid to seal ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))

@@ -25,5 +25,5 @@
 ## AI News
 
 - OpenAI is seeking to dismiss lawsuits tied to the Tumbler Ridge school shooting, arguing it had no duty to alert police, after a federal judge refused to seal the shooter's ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
-- Cohere updated its open-source transcription model with a lower word error rate and launched a 450-million-parameter Nano version built to run on consumer devices ([Source](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/))
-- Vibe-coding startup Anything is shutting down its AI app builder just over a year after raising at a $100M valuation ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
+- Cohere released Transcribe 2, an updated open-source speech-to-text model with a lower word error rate, alongside a 450-million-parameter Nano version built to run on consumer devices ([Source](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/))
+- AI agent startup Instinct partnered with DoorDash so users can order deliveries through their agent without ever opening the DoorDash app ([Source](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/))

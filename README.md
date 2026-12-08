@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI asked courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no duty to alert police, after a judge rejected its bid to seal the shooter's ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
-- Agent startup Instinct partnered with DoorDash so AI agents can place food and grocery orders for users ([Source](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/))
-- YouTube said it will stop paying subscription royalties on "fully AI" music tracks, though it won't remove AI-generated songs from the platform ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))
+- The New York Times sued SpaceXAI, alleging the Grok maker trained its chatbot on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))
+- Roblox is bringing Build, its text-prompt AI game creation tool already used to make over 300,000 games, to the U.S. ([Source](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/))
+- An Anaconda report testing 24 models found that AI safety benchmark scores don't predict which models will break company policy ([Source](https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy))

@@ -25,5 +25,5 @@
 ## AI News
 
 - The New York Times sued SpaceXAI, alleging the Grok maker trained its chatbot on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))
-- Roblox is bringing Build, its text-prompt AI game creation tool already used to make over 300,000 games, to the U.S. ([Source](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/))
-- An Anaconda report testing 24 models found that AI safety benchmark scores don't predict which models will break company policy ([Source](https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy))
+- Canva launched Cora, a new AI design assistant, after laying off staff and cutting its growth projections ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))
+- Niantic Spatial, the creator of Pokémon Go, unveiled Vega, an AI model that builds 3D maps mirroring the real world ([Source](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/))

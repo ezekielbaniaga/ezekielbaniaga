@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Suno introduced a new labeling scheme meant to show how much human involvement went into AI-generated music, redefining what counts as an "AI" track ([Source](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label))
-- Vibe-coding startup Anything is shutting down its AI app builder a year after hitting a $100M valuation and is pointing users to migrate their apps to Replit ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
-- Pangram's CEO said people should "not pretend" its AI-writing detector is infallible, calling mixed human-and-AI text the company's biggest current focus ([Source](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/))
+- OpenAI asked courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no duty to alert police, after a judge rejected its bid to seal the shooter's ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
+- Agent startup Instinct partnered with DoorDash so AI agents can place food and grocery orders for users ([Source](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/))
+- YouTube said it will stop paying subscription royalties on "fully AI" music tracks, though it won't remove AI-generated songs from the platform ([Source](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/))

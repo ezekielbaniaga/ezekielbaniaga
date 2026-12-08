@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI is seeking to dismiss lawsuits tied to the Tumbler Ridge school shooting, arguing it had no duty to alert police, after a federal judge refused to seal the shooter's ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
-- Cohere released Transcribe 2, an updated open-source speech-to-text model with a lower word error rate, alongside a 450-million-parameter Nano version built to run on consumer devices ([Source](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/))
-- AI agent startup Instinct partnered with DoorDash so users can order deliveries through their agent without ever opening the DoorDash app ([Source](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/))
+- Suno introduced a new labeling scheme meant to show how much human involvement went into AI-generated music, redefining what counts as an "AI" track ([Source](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label))
+- Vibe-coding startup Anything is shutting down its AI app builder a year after hitting a $100M valuation and is pointing users to migrate their apps to Replit ([Source](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/))
+- Pangram's CEO said people should "not pretend" its AI-writing detector is infallible, calling mixed human-and-AI text the company's biggest current focus ([Source](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/))

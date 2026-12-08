@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The New York Times sued SpaceXAI, alleging the Grok maker trained its chatbot on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))
-- Canva launched Cora, a new AI design assistant, after laying off staff and cutting its growth projections ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))
-- Niantic Spatial, the creator of Pokémon Go, unveiled Vega, an AI model that builds 3D maps mirroring the real world ([Source](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/))
+- Anthropic barred Claude from being used to research vulnerabilities in widely used encryption, applying the new guardrails to all users including its verified security-research program ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Google released Nano Banana 3, an image model that targets professional editing by breaking images into editable layers ([Source](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/))
+- Roblox brought its AI game creation tool Build to the US, letting anyone turn text prompts into basic games without programming experience ([Source](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/))

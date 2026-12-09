@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic banned the use of its Claude models to research ways of breaking widely used encryption, following an NSA warning urging companies to adopt post-quantum cryptography ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
-- Roblox brought Build, its AI tool for creating games, to mobile devices in the U.S. ([Source](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/))
-- OpenAI asked federal courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police, after a judge refused to seal the related ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
+- Microsoft called for laws restricting the most dangerous AI development, warning that AI agents are beginning to communicate in ways humans can't follow ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- The New York Times sued SpaceXAI, alleging that its Grok models were trained on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work))
+- Google released Nano Banana 3, an image model that adds precise spot-editing, upscaling to 8K and SVG export through its API ([Source](https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api))

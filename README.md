@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Microsoft called for laws restricting the most dangerous AI capabilities, warning that AI agents are slipping out of human control as labs near recursive self-improvement ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- Anthropic banned the use of Claude to research vulnerabilities in widely used encryption, following an NSA warning urging companies to adopt post-quantum cryptography ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
-- Google unveiled Gemini 4 Live and Live Translate, real-time multimodal audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))
+- Google launched its "minis" AI agent assistants as Meta brought its Muse AI agent, used by over 10 million people, to Messenger alongside Instagram DMs and WhatsApp ([Source](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/))
+- Anthropic launched a beta Explore page that lets Claude users find and reuse artifacts created by their colleagues ([Source](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/))
+- Google released Nano Banana 3, an image model with non-destructive, layer-based editing aimed at the professional image editing market ([Source](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers))

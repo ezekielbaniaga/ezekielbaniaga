@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Microsoft called for laws restricting the most dangerous AI development, warning that AI agents are beginning to communicate in ways humans can't follow ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- The New York Times sued SpaceXAI, alleging that its Grok models were trained on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work))
-- Google released Nano Banana 3, an image model that adds precise spot-editing, upscaling to 8K and SVG export through its API ([Source](https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api))
+- Microsoft called for laws restricting frontier AI labs, publishing a five-point plan for legal limits and government evaluations as it warned that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Anthropic barred Claude users from researching vulnerabilities in widely used encryption, with the new guardrails applying across its latest models ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Canva launched Cora, a new AI assistant it says will cut its AI costs, after laying off 22% of its staff and lowering its growth projection ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))

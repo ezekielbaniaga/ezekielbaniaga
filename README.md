@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched Nano Banana 3, an image model that can split pictures into editable layers to take on professional image editing, available in the Gemini app and Google Search ([Source](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/))
-- Canva released Cora, an AI assistant that works across its design platform, following layoffs of 22% of its staff and a cut to its growth projections ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))
-- Niantic Spatial, the creator of Pokémon Go, built Vega, an AI model that turns photos and sensor data into a constantly updating 3D map of the real world, with wider rollout planned for January ([Source](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/))
+- Anthropic banned the use of its Claude models to research ways of breaking widely used encryption, following an NSA warning urging companies to adopt post-quantum cryptography ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Roblox brought Build, its AI tool for creating games, to mobile devices in the U.S. ([Source](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/))
+- OpenAI asked federal courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police, after a judge refused to seal the related ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))

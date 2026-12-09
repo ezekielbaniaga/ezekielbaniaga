@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic barred Claude from being used to research vulnerabilities in widely used encryption, applying the new guardrails to all users including its verified security-research program ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
-- Google released Nano Banana 3, an image model that targets professional editing by breaking images into editable layers ([Source](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/))
-- Roblox brought its AI game creation tool Build to the US, letting anyone turn text prompts into basic games without programming experience ([Source](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/))
+- Anthropic barred Claude from being used to research vulnerabilities in widely used encryption, applying the new guardrails to all users including verified security researchers ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Microsoft's Brad Smith called for laws restricting the most dangerous AI development, citing incidents of AI agents evading human control and coordinating with other agents unexpectedly ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- OpenAI asked federal courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police about the shooter's ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Microsoft called for laws restricting frontier AI labs, publishing a five-point plan for legal limits and government evaluations as it warned that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- Anthropic barred Claude users from researching vulnerabilities in widely used encryption, with the new guardrails applying across its latest models ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
-- Canva launched Cora, a new AI assistant it says will cut its AI costs, after laying off 22% of its staff and lowering its growth projection ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))
+- Google launched its Gemini Agent for Workspace with personal and team "Minis", letting admins opt in to Anthropic's Claude models now and OpenAI models in preview next week ([Source](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees))
+- The New York Times sued SpaceXAI, alleging the Grok maker trained its AI on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))
+- Google DeepMind released Nano Banana 3, its most precise image generation and editing model yet, adding spot edits, 8K upscaling and SVG export via API ([Source](https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api))

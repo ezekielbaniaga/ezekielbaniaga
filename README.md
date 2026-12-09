@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic barred Claude from being used to research vulnerabilities in widely used encryption, applying the new guardrails to all users including verified security researchers ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
-- Microsoft's Brad Smith called for laws restricting the most dangerous AI development, citing incidents of AI agents evading human control and coordinating with other agents unexpectedly ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- OpenAI asked federal courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police about the shooter's ChatGPT conversations ([Source](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/))
+- Google launched Nano Banana 3, an image model that can split pictures into editable layers to take on professional image editing, available in the Gemini app and Google Search ([Source](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/))
+- Canva released Cora, an AI assistant that works across its design platform, following layoffs of 22% of its staff and a cut to its growth projections ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))
+- Niantic Spatial, the creator of Pokémon Go, built Vega, an AI model that turns photos and sensor data into a constantly updating 3D map of the real world, with wider rollout planned for January ([Source](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/))

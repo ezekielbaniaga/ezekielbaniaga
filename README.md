@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched its Gemini Agent for Workspace with personal and team "Minis", letting admins opt in to Anthropic's Claude models now and OpenAI models in preview next week ([Source](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees))
-- The New York Times sued SpaceXAI, alleging the Grok maker trained its AI on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))
-- Google DeepMind released Nano Banana 3, its most precise image generation and editing model yet, adding spot edits, 8K upscaling and SVG export via API ([Source](https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api))
+- Microsoft called for laws restricting the most dangerous AI capabilities, warning that AI agents are slipping out of human control as labs near recursive self-improvement ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Anthropic banned the use of Claude to research vulnerabilities in widely used encryption, following an NSA warning urging companies to adopt post-quantum cryptography ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Google unveiled Gemini 4 Live and Live Translate, real-time multimodal audio models priced to undercut ElevenLabs and OpenAI's flagship voice models by 3x ([Source](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x))

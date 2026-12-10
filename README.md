@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic launched a beta Explore page in Claude that lets users discover and reuse artifacts created by their colleagues ([Source](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues))
-- Senator Josh Hawley introduced a federal moratorium bill on AI data centers, the first such proposal from a Republican senator ([Source](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/))
-- Canva launched Cora, an AI assistant that works across its platform, following layoffs of 22% of its staff and slowing growth ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))
+- AI search startup Exa raised $500M at a $7B valuation, tripling its value in just seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
+- Google launched its consumer AI agent "minis" as Meta brought its Muse agent to Messenger ([Source](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/))
+- Microsoft called for new AI laws and government oversight of advanced models, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))

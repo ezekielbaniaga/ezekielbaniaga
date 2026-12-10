@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched its Gemini agent for Workspace with personal and team "minis" agents, plus opt-in support for Anthropic and OpenAI models ([Source](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees))
-- AI drug discovery startup Valkai hit a $1.5B valuation in a Series B led by Index, with backing from Sequoia and a16z ([Source](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/))
-- Billionaire investor Chamath Palihapitiya is backing a major AI data center push in Arizona, betting it becomes the next hotspot for AI infrastructure ([Source](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/))
+- AI search startup Exa raised a $500M Series D at a $7B valuation led by Menlo Ventures, tripling its value in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
+- Sen. Josh Hawley introduced the Moratorium on AI Data Centers Act, the first data center moratorium bill from a Republican, citing rising household utility costs ([Source](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/))
+- Meta is expanding its Muse AI agent to Messenger and Facebook as Google rolls out its own agent "minis" for Workspace ([Source](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/))

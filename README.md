@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nscale paused work on its West Virginia Monarch data center campus slated to serve Anthropic while it secures financing, as Nvidia warned its neocloud partners may face funding and construction delays ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
-- Gemini in Chrome can now automatically apply users' saved AI skills when they fit the current page and task, with a per-skill on/off toggle ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))
-- Conduct, founded by former Palantir executives, raised $100M at a $1.35B valuation led by Iconiq, betting on what AI coding tools miss ([Source](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/))
+- Jeff Klinger, a 14-year Google veteran, publicly resigned over the company's stance on AI weapons and what he called the reckless pace of AI development ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Microsoft called for laws regulating labs building the most dangerous AI models, with Brad Smith's five-point plan warning that agents are slipping out of human control and pushing for government evaluations of advanced systems ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- The New York Times sued SpaceXAI, alleging its Grok chatbot was trained on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))

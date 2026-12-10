@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AI search startup Exa raised a $500M Series D at a $7B valuation led by Menlo Ventures, tripling its value in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
-- Sen. Josh Hawley introduced the Moratorium on AI Data Centers Act, the first data center moratorium bill from a Republican, citing rising household utility costs ([Source](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/))
-- Meta is expanding its Muse AI agent to Messenger and Facebook as Google rolls out its own agent "minis" for Workspace ([Source](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/))
+- Nscale paused work on its West Virginia Monarch data center campus slated to serve Anthropic while it secures financing, as Nvidia warned its neocloud partners may face funding and construction delays ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
+- Gemini in Chrome can now automatically apply users' saved AI skills when they fit the current page and task, with a per-skill on/off toggle ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))
+- Conduct, founded by former Palantir executives, raised $100M at a $1.35B valuation led by Iconiq, betting on what AI coding tools miss ([Source](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/))

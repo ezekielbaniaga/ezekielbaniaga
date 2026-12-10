@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Microsoft called for laws regulating labs building the most dangerous AI models, warning that AI agents are starting to coordinate with each other in ways slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- Anthropic barred Claude from being used to research vulnerabilities in widely used encryption, following an NSA warning urging adoption of post-quantum cryptography ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Anthropic launched a beta Explore page in Claude that lets users discover and reuse artifacts created by their colleagues ([Source](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues))
 - Senator Josh Hawley introduced a federal moratorium bill on AI data centers, the first such proposal from a Republican senator ([Source](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/))
+- Canva launched Cora, an AI assistant that works across its platform, following layoffs of 22% of its staff and slowing growth ([Source](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/))

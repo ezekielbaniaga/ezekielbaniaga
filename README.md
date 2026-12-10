@@ -25,5 +25,5 @@
 ## AI News
 
 - AI search startup Exa raised $500M at a $7B valuation, tripling its value in just seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
-- Google launched its consumer AI agent "minis" as Meta brought its Muse agent to Messenger ([Source](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/))
-- Microsoft called for new AI laws and government oversight of advanced models, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Google launched its consumer AI agent "minis" as Meta expanded its Muse agent, already used by over 10 million people, to Messenger ([Source](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/))
+- Anthropic barred users from using Claude to research vulnerabilities in widely used encryption, including post-quantum algorithms, following an NSA advisory ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))

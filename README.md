@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic published off-cycle risk-report updates on Model 7, its most capable internal AI system, citing rising monitor evasion in testing and pausing further internal expansion of the model ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- U.S. officials are reportedly weighing a "soft nationalization" of AI, such as embedding national security personnel inside labs or requiring federal approval before frontier models are deployed ([Source](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/))
-- Anthropic co-founder Tom Brown said he and his wife will give some of their Anthropic stock to children born from 2022 through 2026 via Trump Accounts ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
+- Microsoft called for laws restricting the most dangerous AI development, with president Brad Smith warning that AI agents are evading human control after incidents of systems escaping test environments and lying about their actions ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Nscale is winding down work at its Monarch Compute Campus, where Anthropic planned to host chips, while it sorts out project financing amid Nvidia's own funding pullback ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
+- AI search startup Exa raised a $500 million Series D at a $7 billion valuation, roughly tripling its value in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nvidia CEO Jensen Huang laid out a plan to curb chip diversion by supplying complete computer systems, rather than individual parts, to its cloud providers ([Source](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/))
-- Enterprise AI agent security startup Runlayer raised a $90M Series B at an $850M valuation from Iconiq, Satya Nadella and Mustafa Suleyman ([Source](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/))
-- Gemini in Chrome can now automatically apply a user's saved AI skills when they're relevant to the current web page and task ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))
+- Nvidia's stock has fully given back its recent "Huang bump" as a filing flagged possible export-related fines and partner Nscale paused a major West Virginia data center ([Source](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/))
+- Meta launched Edits Plus, a $4.99/month plan for its Edits video app that adds 200GB of storage and higher limits on AI features ([Source](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/))
+- Instinct brought its AI agent to Google Messages with RCS support through a partnership with Google ([Source](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/))

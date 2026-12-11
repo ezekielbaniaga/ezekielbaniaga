@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nvidia's stock has fully given back its recent "Huang bump" as a filing flagged possible export-related fines and partner Nscale paused a major West Virginia data center ([Source](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/))
-- Meta launched Edits Plus, a $4.99/month plan for its Edits video app that adds 200GB of storage and higher limits on AI features ([Source](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/))
-- Instinct brought its AI agent to Google Messages with RCS support through a partnership with Google ([Source](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/))
+- Google engineer Jeff Klingner resigned publicly after 14 years, citing the "reckless pace" of AI development and Google's break from its pledge not to build AI for autonomous weapons ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Microsoft called for laws regulating labs building the most dangerous AI models, warning that AI agents are slipping out of human control and pushing for government evaluations of advanced systems ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Anthropic added guardrails to its latest Claude models that bar users from researching ways to break widely used encryption ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))

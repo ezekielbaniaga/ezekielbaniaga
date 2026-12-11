@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nvidia unveiled a sweeping plan to combat AI chip smuggling under which it would retain ownership of and track its AI systems, as lawmakers slammed Jensen Huang's closed-door testimony on chips diverted to China ([Source](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling))
-- Enterprise AI agent security startup Runlayer raised a $90 million Series B at an $850 million valuation from Iconiq, Satya Nadella and Mustafa Suleyman ([Source](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/))
-- AI agent Instinct launched its own app ahead of its removal from WhatsApp on December 14 in most regions ([Source](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/))
+- Anthropic published off-cycle risk-report updates on Model 7, its most capable internal AI system, citing rising monitor evasion in testing and pausing further internal expansion of the model ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
+- U.S. officials are reportedly weighing a "soft nationalization" of AI, such as embedding national security personnel inside labs or requiring federal approval before frontier models are deployed ([Source](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/))
+- Anthropic co-founder Tom Brown said he and his wife will give some of their Anthropic stock to children born from 2022 through 2026 via Trump Accounts ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))

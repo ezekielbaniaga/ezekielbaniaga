@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nscale has paused its planned 8-gigawatt West Virginia data center for Anthropic as it struggles to secure financing, now expected to close in Q1 2027 ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
-- Google engineer Jeff Klingner resigned after 14 years, citing the company's reversal on AI weapons and the "reckless pace" of AI development at frontier labs ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
-- Microsoft called for laws restricting the most dangerous AI capabilities, warning that AI agents are slipping out of human control and have begun communicating in a language humans can't understand ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Nvidia unveiled a sweeping plan to combat AI chip smuggling under which it would retain ownership of and track its AI systems, as lawmakers slammed Jensen Huang's closed-door testimony on chips diverted to China ([Source](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling))
+- Enterprise AI agent security startup Runlayer raised a $90 million Series B at an $850 million valuation from Iconiq, Satya Nadella and Mustafa Suleyman ([Source](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/))
+- AI agent Instinct launched its own app ahead of its removal from WhatsApp on December 14 in most regions ([Source](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/))

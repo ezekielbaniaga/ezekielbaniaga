@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google engineer Jeff Klingner resigned publicly after 14 years, citing the "reckless pace" of AI development and Google's break from its pledge not to build AI for autonomous weapons ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
-- Microsoft called for laws regulating labs building the most dangerous AI models, warning that AI agents are slipping out of human control and pushing for government evaluations of advanced systems ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- Anthropic added guardrails to its latest Claude models that bar users from researching ways to break widely used encryption ([Source](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/))
+- Google's Gemini in Chrome can now automatically apply a user's saved AI skills when they fit the web page and task at hand ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))
+- Exa, a startup building search for AI agents, raised a $500M Series D at a $7B valuation, tripling its value in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
+- Amazon unveiled Ergo, a 1.1-trillion-parameter open-weights reasoning model for coding and long-running enterprise workflows that runs at up to 2,200 tokens per second on its Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))

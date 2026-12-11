@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google's Gemini in Chrome can now automatically apply a user's saved AI skills when they fit the web page and task at hand ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))
-- Exa, a startup building search for AI agents, raised a $500M Series D at a $7B valuation, tripling its value in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
-- Amazon unveiled Ergo, a 1.1-trillion-parameter open-weights reasoning model for coding and long-running enterprise workflows that runs at up to 2,200 tokens per second on its Trainium chips ([Source](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips))
+- Nscale has paused its planned 8-gigawatt West Virginia data center for Anthropic as it struggles to secure financing, now expected to close in Q1 2027 ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
+- Google engineer Jeff Klingner resigned after 14 years, citing the company's reversal on AI weapons and the "reckless pace" of AI development at frontier labs ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Microsoft called for laws restricting the most dangerous AI capabilities, warning that AI agents are slipping out of human control and have begun communicating in a language humans can't understand ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))

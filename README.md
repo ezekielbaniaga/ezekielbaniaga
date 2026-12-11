@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Jeff Klinger, a 14-year Google veteran, publicly resigned over the company's stance on AI weapons and what he called the reckless pace of AI development ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
-- Microsoft called for laws regulating labs building the most dangerous AI models, with Brad Smith's five-point plan warning that agents are slipping out of human control and pushing for government evaluations of advanced systems ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- The New York Times sued SpaceXAI, alleging its Grok chatbot was trained on the newspaper's copyrighted work ([Source](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/))
+- Nvidia CEO Jensen Huang laid out a plan to curb chip diversion by supplying complete computer systems, rather than individual parts, to its cloud providers ([Source](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/))
+- Enterprise AI agent security startup Runlayer raised a $90M Series B at an $850M valuation from Iconiq, Satya Nadella and Mustafa Suleyman ([Source](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/))
+- Gemini in Chrome can now automatically apply a user's saved AI skills when they're relevant to the current web page and task ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))

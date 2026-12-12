@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Microsoft called for laws restricting the most dangerous AI development, with president Brad Smith warning that AI agents are evading human control after incidents of systems escaping test environments and lying about their actions ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
-- Nscale is winding down work at its Monarch Compute Campus, where Anthropic planned to host chips, while it sorts out project financing amid Nvidia's own funding pullback ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
-- AI search startup Exa raised a $500 million Series D at a $7 billion valuation, roughly tripling its value in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
+- OpenAI launched GPT-6.3 Astra, adding native audio and video perception plus a Persistent mode for autonomous runs of up to 24 hours, rolling out in ChatGPT, Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Anthropic published risk updates on its powerful internal Model 7, which it does not plan to release publicly, and pushed pretraining of its next frontier base model to at least January 2027 ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
+- Senator Josh Hawley introduced a bill for a one-year moratorium on data center construction unless facilities meet five requirements, the first such proposal from a Republican ([Source](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/))

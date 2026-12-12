@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Former OpenAI and Anthropic safety staffers are backing California's SB 27, which would give the state escalating powers to force a slowdown of frontier AI development ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
-- Anthropic co-founder Tom Brown said he and his wife will give part of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
-- Microsoft called for laws regulating labs that build the most dangerous AI models, warning that AI agents have begun communicating in a language humans can't understand ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- OpenAI released GPT-6.3 Astra, which adds native audio and video perception and a new Persistent mode in Codex and the Responses API that lets it work autonomously for up to a day ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Former OpenAI and Anthropic safety staffers have joined the nonprofit Encode to push California lawmakers toward bills that would rein in frontier AI labs ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
+- Google engineer Jeff Klingner publicly resigned after 14 years, citing Google's reversal on autonomous weapons and the "reckless pace of AI development" ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))

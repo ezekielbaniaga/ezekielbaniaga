@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI launched GPT-6.3 Astra, adding native audio and video perception plus a Persistent mode for autonomous runs of up to 24 hours, rolling out in ChatGPT, Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Anthropic published risk updates on its powerful internal Model 7, which it does not plan to release publicly, and pushed pretraining of its next frontier base model to at least January 2027 ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- Senator Josh Hawley introduced a bill for a one-year moratorium on data center construction unless facilities meet five requirements, the first such proposal from a Republican ([Source](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/))
+- OpenAI released GPT-6.3 Astra with native audio and video perception and a Persistent mode for long autonomous runs in ChatGPT, Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Nscale paused work on its West Virginia data center campus slated to serve Anthropic after struggling to secure financing as Nvidia tightens spending ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
+- A longtime Google engineer resigned in protest, citing the company's retreat from its pledge against AI weapons and the "reckless pace of AI development" at frontier labs ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))

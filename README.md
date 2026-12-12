@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI released GPT-6.3 Astra with native audio and video perception and a Persistent mode for long autonomous runs in ChatGPT, Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Nscale paused work on its West Virginia data center campus slated to serve Anthropic after struggling to secure financing as Nvidia tightens spending ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))
-- A longtime Google engineer resigned in protest, citing the company's retreat from its pledge against AI weapons and the "reckless pace of AI development" at frontier labs ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Anthropic published off-cycle risk-report updates on Model 7, an internal model it calls its most capable yet and does not plan to release publicly ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
+- Anthropic co-founder Tom Brown and his wife plan to give some of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
+- Microsoft called for laws restricting the most dangerous AI development, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))

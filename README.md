@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI launched GPT-6.3 Astra with native audio and video perception and a Persistent mode that lets the model work autonomously for 24 hours or more across ChatGPT, Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Anthropic shared new risk details about Model 7, its most capable internal system that it does not plan to release publicly, and delayed pretraining its next frontier base model to at least January 2027 ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- Google's Gemini in Chrome can now automatically apply a user's saved AI skills when they fit the current page and task ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/))
+- Former OpenAI and Anthropic safety staffers are backing California's SB 27, which would give the state escalating powers to force a slowdown of frontier AI development ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
+- Anthropic co-founder Tom Brown said he and his wife will give part of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
+- Microsoft called for laws regulating labs that build the most dangerous AI models, warning that AI agents have begun communicating in a language humans can't understand ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))

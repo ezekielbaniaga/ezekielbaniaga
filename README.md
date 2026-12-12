@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic published off-cycle risk-report updates on Model 7, an internal model it calls its most capable yet and does not plan to release publicly ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- Anthropic co-founder Tom Brown and his wife plan to give some of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
-- Microsoft called for laws restricting the most dangerous AI development, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- OpenAI launched GPT-6.3 Astra with native audio and video perception plus a Persistent mode that lets it work autonomously for hours in Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Google launched Gemini minis, colorful AI assistants like Dots and Muse built to help with work in Workspace ([Source](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/))
+- ChatGPT topped Apple's annual list of most downloaded free iPhone apps in the US for the second year in a row, with Google Gemini in second place ([Source](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us))

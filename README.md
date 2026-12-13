@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic co-founder Tom Brown and his wife Michelle say they will give some of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
-- Anthropic published risk report updates on Model 7, its most capable internal system that it has no plans to release publicly, and delayed pretraining of its next frontier base model to at least January 2027 ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- Microsoft called for laws limiting the most dangerous AI capabilities and for government evaluations of frontier systems, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- OpenAI launched GPT-6.3 Astra with native audio and video perception and a 24-hour Persistent mode for long autonomous runs in Codex and its API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Former OpenAI and Anthropic safety staff are backing bills such as California's SB 27 to slow frontier AI development at their former employers ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
+- Google may have paused its work with data labeling startup Mercor, though sources say the move is not tied to Mercor's China business ([Source](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/))

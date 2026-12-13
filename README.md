@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI released GPT-6.3 Astra, which adds native audio and video perception and a new Persistent mode in Codex and the Responses API that lets it work autonomously for up to a day ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Former OpenAI and Anthropic safety staffers have joined the nonprofit Encode to push California lawmakers toward bills that would rein in frontier AI labs ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
-- Google engineer Jeff Klingner publicly resigned after 14 years, citing Google's reversal on autonomous weapons and the "reckless pace of AI development" ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Anthropic co-founder Tom Brown and his wife plan to give some of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
+- Google's Gemini in Chrome can now automatically apply a user's saved AI skills when they're relevant to the current web page and task ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills))
+- Anthropic's off-cycle Risk Report updates reveal details of Model 7, its most capable AI system to date, which it has no plans to release publicly ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))

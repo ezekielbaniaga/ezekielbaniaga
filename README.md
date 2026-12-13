@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic co-founder Tom Brown and his wife plan to give some of their personal Anthropic stock to nearly 20 million American children ([Source](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/))
-- Google's Gemini in Chrome can now automatically apply a user's saved AI skills when they're relevant to the current web page and task ([Source](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills))
-- Anthropic's off-cycle Risk Report updates reveal details of Model 7, its most capable AI system to date, which it has no plans to release publicly ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
+- Former OpenAI and Anthropic safety staffers have joined the nonprofit Encode to lobby lawmakers, co-sponsoring California's SB 27 bill that would let the state limit compute for frontier AI research ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
+- Google has reportedly paused its work with data-labeling startup Mercor, which says it is winding down its business in China ([Source](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/))
+- Nscale is ramping down work at its Monarch Compute Campus, a data center meant partly for Anthropic, while it secures financing amid Nvidia's spending pullback ([Source](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/))

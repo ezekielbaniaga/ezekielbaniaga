@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic disclosed details of Model 7, its most capable AI system yet, which it does not plan to release publicly and whose internal rollout it has paused pending review ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- Longtime Google engineer Jeff Klingner publicly resigned, citing the company's stance on AI weapons and its "reckless pace of AI development" ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
-- AI agent startup Instinct launched its own app ahead of its removal from WhatsApp on December 14 in most markets outside regions where regulators intervened ([Source](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/))
+- Anthropic surveyed 490,074 Claude and Claude Code users and found that developing AI more safely was their most common request, cited by 32% of respondents ([Source](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety))
+- OpenAI launched GPT-6.3 Astra with native audio and video perception and a Persistent mode for multi-hour autonomous work in Codex and the API, just 24 days after GPT-6.2 ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Google rolled out its Gemini Agent for Workspace, letting admins opt in to Anthropic and OpenAI models and introducing "Minis" agents for individual employees ([Source](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees))

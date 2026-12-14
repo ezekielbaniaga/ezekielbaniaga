@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic surveyed more than 490,000 Claude and Claude Code users and found their most common request was for AI to be developed more safely, though TechCrunch notes the self-selected sample may not be representative ([Source](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/))
-- OpenAI released GPT-6.3 Astra across ChatGPT, Codex and its API, adding native audio-video perception and a Persistent mode that lets the model work autonomously for up to 24 hours ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Microsoft called for AI laws and government evaluations of the most advanced AI systems, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))
+- Startups are paying physicians around $500 an hour to train AI clones of themselves that pharmaceutical companies like Pfizer can poll instead of interviewing real doctors, though researchers question how faithful the replicas are ([Source](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/))
+- OpenAI reportedly missed most of its November revenue targets as growth slowed sharply since early fall, with price cuts and a weak reception for GPT-6.2 cited as causes ([Source](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/))
+- AI agent company Instinct launched its own standalone app ahead of its personal agent being removed from WhatsApp on December 14 in most markets outside Europe, Brazil and Turkey ([Source](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/))

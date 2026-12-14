@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Startups are paying physicians around $500 an hour to train AI clones of themselves that pharmaceutical companies like Pfizer can poll instead of interviewing real doctors, though researchers question how faithful the replicas are ([Source](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/))
-- OpenAI reportedly missed most of its November revenue targets as growth slowed sharply since early fall, with price cuts and a weak reception for GPT-6.2 cited as causes ([Source](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/))
-- AI agent company Instinct launched its own standalone app ahead of its personal agent being removed from WhatsApp on December 14 in most markets outside Europe, Brazil and Turkey ([Source](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/))
+- Google launched a new Gemini agent for consumers and enterprises that takes on Instinct and Muse, connecting to Gmail, Calendar and Drive and even calling businesses on a user's behalf, rolling out first in the U.S., Canada, Australia and South Korea ([Source](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/))
+- A fresh wave of hacks using an AI-powered tool called Artex hit at least 80 U.S. government systems, with security firms noting the attackers wrote their notes in Chinese ([Source](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites))
+- OpenAI released GPT-6.3 Astra across ChatGPT, Codex and its API, featuring native audio-video perception and a "Persistent" mode that lets the model work autonomously for up to 24 hours ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))

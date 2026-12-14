@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic surveyed 490,074 Claude and Claude Code users and found that developing AI more safely was their most common request, cited by 32% of respondents ([Source](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/))
-- OpenAI launched GPT-6.3 Astra with native audio and video perception and a Persistent mode that lets it work autonomously for hours in Codex and the API ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Longtime Google engineer Jeff Klingner resigned over what he called the reckless pace of AI development and Google's reversal on not building AI for autonomous weapons ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Former safety staff from OpenAI and Anthropic are pressing lawmakers for legislation to slow frontier AI development, arguing that competitive pressure inside the labs has undermined safety efforts ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
+- Security firm Tracebit found that video games like Tetris can distract offensive AI agents, cutting their confirmed completed objectives by 21% ([Source](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/))
+- Anthropic published risk-report updates on Model 7, its most capable system to date, which it plans to keep internal on newly built, highly restricted compute clusters ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))

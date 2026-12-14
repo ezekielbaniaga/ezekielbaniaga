@@ -24,6 +24,6 @@
 
 ## AI News
 
+- Anthropic surveyed more than 490,000 Claude and Claude Code users and found their most common request was for AI to be developed more safely, though TechCrunch notes the self-selected sample may not be representative ([Source](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/))
 - OpenAI released GPT-6.3 Astra across ChatGPT, Codex and its API, adding native audio-video perception and a Persistent mode that lets the model work autonomously for up to 24 hours ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- Google engineer Jeff Klingner quit after 14 years at the company, citing Google's reversal on autonomous weapons and what he called the "reckless pace of AI development" ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
-- Google launched its Gemini Agent for Workspace, which supports Anthropic and OpenAI models and adds personal "Minis" agents for individual employees ([Source](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees))
+- Microsoft called for AI laws and government evaluations of the most advanced AI systems, warning that AI agents are slipping out of human control ([Source](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/))

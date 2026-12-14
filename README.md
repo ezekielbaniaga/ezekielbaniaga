@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched a new Gemini agent for consumers and enterprises that takes on Instinct and Muse, connecting to Gmail, Calendar and Drive and even calling businesses on a user's behalf, rolling out first in the U.S., Canada, Australia and South Korea ([Source](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/))
-- A fresh wave of hacks using an AI-powered tool called Artex hit at least 80 U.S. government systems, with security firms noting the attackers wrote their notes in Chinese ([Source](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites))
-- OpenAI released GPT-6.3 Astra across ChatGPT, Codex and its API, featuring native audio-video perception and a "Persistent" mode that lets the model work autonomously for up to 24 hours ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- OpenAI launched Skydive, a voice-controlled computer-use feature in the ChatGPT desktop app that it says works seventeen times faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License with autonomous desktop control, automatically routing existing deepseek-flash API calls to the new weights ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))
+- Apple said its latest software update expands Siri AI but will not include the audio intelligence tools Siri Recap and Live Rewind ([Source](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/))

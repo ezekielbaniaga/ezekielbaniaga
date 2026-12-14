@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Former safety staff from OpenAI and Anthropic are pressing lawmakers for legislation to slow frontier AI development, arguing that competitive pressure inside the labs has undermined safety efforts ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
-- Security firm Tracebit found that video games like Tetris can distract offensive AI agents, cutting their confirmed completed objectives by 21% ([Source](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/))
-- Anthropic published risk-report updates on Model 7, its most capable system to date, which it plans to keep internal on newly built, highly restricted compute clusters ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
+- OpenAI released GPT-6.3 Astra across ChatGPT, Codex and its API, adding native audio-video perception and a Persistent mode that lets the model work autonomously for up to 24 hours ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- Google engineer Jeff Klingner quit after 14 years at the company, citing Google's reversal on autonomous weapons and what he called the "reckless pace of AI development" ([Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/))
+- Google launched its Gemini Agent for Workspace, which supports Anthropic and OpenAI models and adds personal "Minis" agents for individual employees ([Source](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees))

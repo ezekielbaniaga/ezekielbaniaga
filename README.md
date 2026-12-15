@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Oracle said its AI infrastructure build-out is fully funded from fiscal 2027 through fiscal 2030, excluding debt refinancing, pushing back on AI-bubble skeptics ([Source](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/))
-- OpenAI launched GPT-6.3 Astra, adding native audio and video perception and a 24-hour Persistent mode while keeping its prior API pricing ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- AI search startup Exa raised $500M at a $7B valuation led by Menlo Ventures, roughly tripling its valuation in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))
+- Perplexity reportedly raised new funding at a $35 billion valuation, with Nvidia participating in the round ([Source](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/))
+- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License, adding autonomous desktop control and higher coding benchmark scores ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))
+- OpenAI introduced Skydive, a ChatGPT desktop feature for fast voice-controlled computer use with weekly usage caps tied to subscription tier ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))

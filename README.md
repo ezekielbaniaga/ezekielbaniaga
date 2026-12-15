@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Oracle said it is fully funded for its AI infrastructure build-out through fiscal 2030, pushing back on investor worries about AI spending and OpenAI's finances ([Source](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/))
-- Meta launched Muse Ember 1.1, an updated small proprietary model that cuts per-task costs in half ([Source](https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half))
-- MIT Technology Review argues that while AI has taught robots to reason, they still need to learn physical movement, with simulation playing a key role ([Source](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/))
+- UK's competition regulator ordered Meta to let third-party AI agents operate on WhatsApp during its antitrust probe, after Meta blocked the Instinct agent ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/))
+- OpenAI unveiled Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime ([Source](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime))
+- Neuralwatt raised a $7 million seed round for software it says can double data center inference capacity without needing more power ([Source](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/))

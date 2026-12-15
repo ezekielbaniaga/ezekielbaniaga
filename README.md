@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Perplexity reportedly raised new funding at a $35 billion valuation, with Nvidia participating in the round ([Source](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/))
-- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License, adding autonomous desktop control and higher coding benchmark scores ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))
-- OpenAI introduced Skydive, a ChatGPT desktop feature for fast voice-controlled computer use with weekly usage caps tied to subscription tier ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- Oracle said it is fully funded for its AI infrastructure build-out through fiscal 2030, pushing back on investor worries about AI spending and OpenAI's finances ([Source](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/))
+- Meta launched Muse Ember 1.1, an updated small proprietary model that cuts per-task costs in half ([Source](https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half))
+- MIT Technology Review argues that while AI has taught robots to reason, they still need to learn physical movement, with simulation playing a key role ([Source](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/))

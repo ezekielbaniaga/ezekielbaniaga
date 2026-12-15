@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The UK's competition regulator ordered Meta to let third-party AI agents remain on WhatsApp during its investigation, after the AI agent Instinct was blocked from the app ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct))
-- OpenAI launched Skydive, a ChatGPT desktop feature that lets users control their computer by voice and that OpenAI says runs 17x faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
-- Perplexity closed a funding round at a $35 billion valuation with substantial backing from Nvidia ([Source](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/))
+- Nvidia is reportedly pausing shipments of four AI chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to Reuters ([Source](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/))
+- Google DeepMind unveiled Lyria 4, a music generation and editing model available to enterprises and developers through the Gemini API and Google AI Studio ([Source](https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use))
+- Nvidia released Nemotron 3.5 Decision, its first open-weight, customizable 8-billion-parameter decision model ([Source](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/))

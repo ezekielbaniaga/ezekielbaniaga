@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI launched Skydive, a voice-controlled computer-use feature in the ChatGPT desktop app for macOS, initially for Pro subscribers outside the EEA, UK and Switzerland and for Business Premium customers globally ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
-- Google is rolling out a new Gemini agent to all users in the U.S., Canada, Australia and South Korea, with more countries planned for next year ([Source](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/))
-- Perplexity raised funding at a $35 billion valuation with substantial backing from Nvidia ([Source](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/))
+- Oracle said its AI infrastructure build-out is fully funded from fiscal 2027 through fiscal 2030, excluding debt refinancing, pushing back on AI-bubble skeptics ([Source](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/))
+- OpenAI launched GPT-6.3 Astra, adding native audio and video perception and a 24-hour Persistent mode while keeping its prior API pricing ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
+- AI search startup Exa raised $500M at a $7B valuation led by Menlo Ventures, roughly tripling its valuation in seven months ([Source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/))

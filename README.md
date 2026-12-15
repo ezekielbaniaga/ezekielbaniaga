@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nvidia is reportedly pausing shipments of some AI chips to China even though current U.S. export rules allow those sales, following probes into alleged chip diversion ([Source](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/))
-- Anthropic's Claude now lets Pro, Max, and Ultra subscribers create custom home screen widgets on iOS and Android ([Source](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/))
-- Freebuff raised a $15 million Series A for its ad-supported AI coding assistant, betting that ads can pay for free AI tools ([Source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools))
+- The UK's competition regulator ordered Meta to let third-party AI agents remain on WhatsApp during its investigation, after the AI agent Instinct was blocked from the app ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct))
+- OpenAI launched Skydive, a ChatGPT desktop feature that lets users control their computer by voice and that OpenAI says runs 17x faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- Perplexity closed a funding round at a $35 billion valuation with substantial backing from Nvidia ([Source](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/))

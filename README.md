@@ -24,6 +24,6 @@
 
 ## AI News
 
-- UK's competition regulator ordered Meta to let third-party AI agents operate on WhatsApp during its antitrust probe, after Meta blocked the Instinct agent ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/))
-- OpenAI unveiled Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime ([Source](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime))
-- Neuralwatt raised a $7 million seed round for software it says can double data center inference capacity without needing more power ([Source](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/))
+- Nvidia is reportedly pausing shipments of some AI chips to China even though current U.S. export rules allow those sales, following probes into alleged chip diversion ([Source](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/))
+- Anthropic's Claude now lets Pro, Max, and Ultra subscribers create custom home screen widgets on iOS and Android ([Source](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/))
+- Freebuff raised a $15 million Series A for its ad-supported AI coding assistant, betting that ads can pay for free AI tools ([Source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools))

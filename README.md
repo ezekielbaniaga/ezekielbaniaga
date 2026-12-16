@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Allstate's new SEC filing says the massive tech outage it suffered was caused by what it now believes were AI-driven cyberattacks ([Source](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/))
-- The UK's Competition and Markets Authority ordered Meta to allow other companies' AI agents on WhatsApp while its anti-competition probe continues ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/))
-- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License, adding autonomous desktop control capabilities ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))
+- AI interpretability startup Goodfire, one of OpenAI's safety auditors, raised $200 million in a Series C round at a $2.1 billion valuation ([Source](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation))
+- Meta launched its AI agent Muse in India, initially on iOS, after forcing rival agent Instinct off WhatsApp ([Source](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp))
+- Anthropic rolled out a feature that lets Claude users create custom Home Screen widgets on iOS and Android ([Source](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/))

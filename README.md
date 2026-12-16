@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The UK's Competition and Markets Authority ordered Meta to allow third-party AI agents back on WhatsApp after it blocked rival agent Instinct ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct))
-- OpenAI launched GPT-6.3 Astra with native audio-video perception and a new Persistent mode that lets the model work autonomously for up to 24 hours ([Source](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode))
-- DeepSeek released DeepSeek-V4.1-Flash-1214 as open weights under an MIT License, adding autonomous desktop-control capabilities ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))
+- Anthropic published off-cycle risk-report updates on Model 7, its most capable internal system, which it says will not be released publicly ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
+- Oracle said it is fully funded for its AI build-out through fiscal 2030 despite reporting negative free cash flow of $24.4 billion for the quarter ([Source](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/))
+- Apple said its new Siri AI features Recap and Live Rewind won't ship with its latest software update, delaying their public release ([Source](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update))

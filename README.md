@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic published off-cycle risk-report updates on Model 7, its most capable internal system, which it says will not be released publicly ([Source](https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7))
-- Oracle said it is fully funded for its AI build-out through fiscal 2030 despite reporting negative free cash flow of $24.4 billion for the quarter ([Source](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/))
-- Apple said its new Siri AI features Recap and Live Rewind won't ship with its latest software update, delaying their public release ([Source](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update))
+- Allstate admitted in an SEC filing that its massive tech outage was caused by what it believes were AI-driven cyberattacks, forcing it to take applications offline ([Source](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/))
+- Nvidia released Nemotron 3.5 Decision, an open model for simple AI agent decisions like routing and security checks, saying nearly a fifth of agent decisions can be handled by it ([Source](https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision))
+- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License, adding autonomous desktop control capabilities ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))

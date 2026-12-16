@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Nvidia is reportedly pausing shipments of four AI chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to Reuters ([Source](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/))
-- Google DeepMind unveiled Lyria 4, a music generation and editing model available to enterprises and developers through the Gemini API and Google AI Studio ([Source](https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use))
-- Nvidia released Nemotron 3.5 Decision, its first open-weight, customizable 8-billion-parameter decision model ([Source](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/))
+- Allstate's new SEC filing says the massive tech outage it suffered was caused by what it now believes were AI-driven cyberattacks ([Source](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/))
+- The UK's Competition and Markets Authority ordered Meta to allow other companies' AI agents on WhatsApp while its anti-competition probe continues ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/))
+- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License, adding autonomous desktop control capabilities ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))

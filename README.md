@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Adobe will let Photoshop and Lightroom users switch off generative AI features via a new settings toggle, with Illustrator, InDesign, Premiere and After Effects to follow in 2027 ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))
-- Cloudflare's annual review shows bot traffic now exceeds human traffic online, with AI training overtaking search engines as the main driver of bot activity ([Source](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/))
-- Amazon has started shipping the $499.99 Echo Show 16, a large-screen device with Alexa+ built in that is pitched as an AI-powered family organizer ([Source](https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/))
+- Google will let K-12 administrators and parents turn off AI features like AI Overviews and AI Mode in Search as part of a $1 billion FTC settlement over its Gemini rollout to children under 13 ([Source](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/))
+- Google unveiled Gemini Titanium, a cybersecurity AI model that helped five researchers find more than 100 previously unknown critical vulnerabilities in 48 hours, though it has no plans for a public release ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
+- Cognition, maker of the Devin coding agent, acquired security firm Zellic, its second cybersecurity acquisition in as many months ([Source](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/))

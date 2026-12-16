@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Allstate admitted in an SEC filing that its massive tech outage was caused by what it believes were AI-driven cyberattacks, forcing it to take applications offline ([Source](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/))
-- Nvidia released Nemotron 3.5 Decision, an open model for simple AI agent decisions like routing and security checks, saying nearly a fifth of agent decisions can be handled by it ([Source](https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision))
-- DeepSeek released V4.1-Flash-1214 as open weights under the MIT License, adding autonomous desktop control capabilities ([Source](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control))
+- Adobe will let Photoshop and Lightroom users switch off generative AI features via a new settings toggle, with Illustrator, InDesign, Premiere and After Effects to follow in 2027 ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))
+- Cloudflare's annual review shows bot traffic now exceeds human traffic online, with AI training overtaking search engines as the main driver of bot activity ([Source](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/))
+- Amazon has started shipping the $499.99 Echo Show 16, a large-screen device with Alexa+ built in that is pitched as an AI-powered family organizer ([Source](https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/))

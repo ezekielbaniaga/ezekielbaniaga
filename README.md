@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Meta's Muse agent can now generate images and videos up to 30 seconds long via new Muse Image 2 and Muse Video 2 models ([Source](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/))
-- OpenAI launched Skydive, a desktop ChatGPT feature for paid users that lets people control their computer by voice, which it says is 17x faster than its existing Voice mode ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
-- MIT Technology Review's daily briefing looks back at AI's year in 10 charts alongside China's tightening grip on rare earth supplies ([Source](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/))
+- Mistral released two open-weight models, Mistral Nano and Mistral Flash 5, with Flash 5 pitched as on par with DeepSeek's latest model in a bid to challenge China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
+- Senators Tim Scott and Elizabeth Warren asked Nvidia's board to testify publicly in January about alleged smuggling of advanced AI chips into China, threatening subpoenas if they decline ([Source](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/))
+- Anthropic expanded Claude's voice features so users can trigger tasks, dictate emails and other text, and try Live Translate in beta ([Source](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/))

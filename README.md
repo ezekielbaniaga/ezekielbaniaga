@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Mistral released two open-weight models, Mistral Nano and Mistral Flash 5, with Flash 5 pitched as on par with DeepSeek's latest model in a bid to challenge China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
-- Senators Tim Scott and Elizabeth Warren asked Nvidia's board to testify publicly in January about alleged smuggling of advanced AI chips into China, threatening subpoenas if they decline ([Source](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/))
-- Anthropic expanded Claude's voice features so users can trigger tasks, dictate emails and other text, and try Live Translate in beta ([Source](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/))
+- Google unveiled Gemini Titanium, a specialized cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours and won't be released to the general public ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
+- A bipartisan group of state attorneys general is using existing law rather than new legislation to rein in frontier AI, asking a federal judge to pause high-risk AI releases until their safety can be independently verified ([Source](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/))
+- OpenAI launched Skydive, a ChatGPT desktop feature for Pro users that offers high-speed, voice-controlled computer use ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched Titanium, its first dedicated frontier cybersecurity model, to a small group of partner organizations, with no current plans to make it a mainstream Gemini model ([Source](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/))
-- Meta opened its Muse Video 2 and Muse Image 2 generative models to outside developers, with Muse Video 2 topping AI video rankings and producing 30-second clips for about $2.40 ([Source](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40))
-- AI video startup Higgsfield has built a fast-growing business and was reportedly preparing a funding extension valuing it at around $15 billion ([Source](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/))
+- OpenAI says its GPT-6 Cyber model produced a working exploit for a critical NGINX flaw on a heavily loaded test server where OpenAI's own scripted exploit failed ([Source](https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit))
+- MIT Technology Review rounded up the year in AI with 10 charts showing what changed across the industry in 2026 ([Source](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/))
+- Former OpenAI and Anthropic safety staff are backing California bills that would let the state cap compute for frontier AI research and restrict recursive self-improvement ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))

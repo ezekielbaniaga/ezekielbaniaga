@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Adobe is adding a setting that lets Photoshop and Lightroom users turn off generative AI features, with Illustrator and InDesign to follow in January after photographers raised concerns about AI editing and image authenticity ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))
-- Meta has begun rolling out its Muse AI agent in beta to Meta AI glasses in the US, letting wearers talk to it by voice as they do on other devices ([Source](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us))
-- The UK's CMA ordered Meta to allow third-party AI agents on WhatsApp during its investigation after the app blocked Instinct, an order Meta has pushed back on ([Source](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct))
+- Sworn statements from former OpenAI and Anthropic researchers, filed in a lawsuit by four state attorneys general, allege the companies loosened safety standards to stay competitive, which Anthropic disputes ([Source](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/))
+- Google will let schools switch off AI features in Search as part of a $1 billion settlement with the FTC over children's privacy claims under COPPA ([Source](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/))
+- Google unveiled Gemini Titanium, a restricted-access cybersecurity AI model that it says found more than 100 critical vulnerabilities in 48 hours ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))

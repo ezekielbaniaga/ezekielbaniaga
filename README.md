@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google unveiled Gemini Titanium, a cybersecurity AI model that helped five researchers find more than 100 previously unknown critical vulnerabilities in 48 hours, though it won't be released to the general public ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
-- Cyera, a cybersecurity startup focused on keeping AI agents safe, has raised $1 billion ([Source](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b))
-- OpenAI's Skydive brings voice-controlled computer use to the ChatGPT desktop app, which OpenAI says runs 17x faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- Google launched Titanium, its first dedicated frontier cybersecurity model, to a small group of partner organizations, with no current plans to make it a mainstream Gemini model ([Source](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/))
+- Meta opened its Muse Video 2 and Muse Image 2 generative models to outside developers, with Muse Video 2 topping AI video rankings and producing 30-second clips for about $2.40 ([Source](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40))
+- AI video startup Higgsfield has built a fast-growing business and was reportedly preparing a funding extension valuing it at around $15 billion ([Source](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/))

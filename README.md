@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI says its GPT-6 Cyber model produced a working exploit for a critical NGINX flaw on a heavily loaded test server where OpenAI's own scripted exploit failed ([Source](https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit))
-- MIT Technology Review rounded up the year in AI with 10 charts showing what changed across the industry in 2026 ([Source](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/))
-- Former OpenAI and Anthropic safety staff are backing California bills that would let the state cap compute for frontier AI research and restrict recursive self-improvement ([Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/))
+- Meta's Muse agent can now generate images and videos up to 30 seconds long via new Muse Image 2 and Muse Video 2 models ([Source](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/))
+- OpenAI launched Skydive, a desktop ChatGPT feature for paid users that lets people control their computer by voice, which it says is 17x faster than its existing Voice mode ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- MIT Technology Review's daily briefing looks back at AI's year in 10 charts alongside China's tightening grip on rare earth supplies ([Source](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/))

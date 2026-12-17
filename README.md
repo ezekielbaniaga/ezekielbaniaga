@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI says its GPT-6 Cyber model achieved code execution on an NGINX flaw against a heavily loaded test server where OpenAI's own scripted exploit failed, with fixes shipped in NGINX Open Source 1.31.9 and 1.30.7 ([Source](https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit))
-- Meta's new Muse Video 2 has overtaken Google as the highest-scoring AI video model, offering 30-second clips to developers for $2.40 ([Source](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40))
-- Adobe will let Photoshop and Lightroom users turn off generative AI features through a new toggle in the app settings ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))
+- Google unveiled Gemini Titanium, a cybersecurity AI model that helped five researchers find more than 100 previously unknown critical vulnerabilities in 48 hours, though it won't be released to the general public ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
+- Cyera, a cybersecurity startup focused on keeping AI agents safe, has raised $1 billion ([Source](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b))
+- OpenAI's Skydive brings voice-controlled computer use to the ChatGPT desktop app, which OpenAI says runs 17x faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Thinking Machines launched a limited preview of Inkling Interaction, its real-time voice, video and screen-sharing AI model, about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
-- Mistral's new Mistral 5 Nano and Flash models outperform its prior flagship at a fraction of the size, with Nano able to run on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
-- A bipartisan group of state attorneys general sued major AI developers, arguing they can rein in "ultrahazardous" frontier AI under existing law without needing new legislation ([Source](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/))
+- Google launched Titanium, its first dedicated frontier cybersecurity model, to a small group of partners who it says used it to uncover more than 100 zero-day vulnerabilities in 48 hours ([Source](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/))
+- OpenAI says its GPT-6 Cyber model achieved code execution on a busy NGINX test server by exploiting a since-patched flaw where its own scripted exploit had failed ([Source](https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit))
+- Adobe is rolling out a setting that lets Photoshop, Lightroom and other Creative Cloud users turn off all generative AI features ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))

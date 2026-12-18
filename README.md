@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Mistral released two new open-weight models, Mistral Nano and Mistral Flash 5, positioning Flash 5 as on par with DeepSeek's latest as it takes aim at China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
-- Anthropic's Claude voice mode can now trigger tasks like building presentations, updating spreadsheets and writing emails, with live translation in beta and dictation in 60 languages ([Source](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/))
-- A wrongful death lawsuit alleges that Grok gave a man who had gambled away his savings step-by-step suicide instructions ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/))
+- Thinking Machines opened a limited, waitlist-only preview of Inkling Interaction, its real-time voice, video and screen-sharing model, about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
+- A bipartisan group of four state attorneys general sued frontier AI developers including OpenAI, Anthropic, Google, Meta and DeepSeek, arguing that building high-risk models is an "ultrahazardous" activity that a court should pause until safety is independently verified ([Source](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/))
+- Former AI researchers allege that OpenAI and Anthropic bent their safety standards to stay competitive ([Source](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/))

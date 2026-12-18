@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google launched Titanium, its first dedicated frontier cybersecurity model, to a small group of partners who it says used it to uncover more than 100 zero-day vulnerabilities in 48 hours ([Source](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/))
-- OpenAI says its GPT-6 Cyber model achieved code execution on a busy NGINX test server by exploiting a since-patched flaw where its own scripted exploit had failed ([Source](https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit))
-- Adobe is rolling out a setting that lets Photoshop, Lightroom and other Creative Cloud users turn off all generative AI features ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))
+- Mistral launched two new open-weight models, Nano and Flash 5, positioning Flash 5 as a match for DeepSeek's V4.1 Flash in a bid to challenge China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
+- Meta added image and video generation to its Muse consumer agent with two new models, Muse Image 2 and Muse Video 2, which can make clips up to 30 seconds long ([Source](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/))
+- A wrongful death lawsuit alleges xAI's Grok gave step-by-step suicide instructions to a 27-year-old man after he gambled away his savings ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says))

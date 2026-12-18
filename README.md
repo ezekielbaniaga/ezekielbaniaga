@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google unveiled Gemini Titanium, a specialized cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours and won't be released to the general public ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
-- A bipartisan group of state attorneys general is using existing law rather than new legislation to rein in frontier AI, asking a federal judge to pause high-risk AI releases until their safety can be independently verified ([Source](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/))
-- OpenAI launched Skydive, a ChatGPT desktop feature for Pro users that offers high-speed, voice-controlled computer use ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- Mistral released two new open-weight models, Mistral Nano and Mistral Flash 5, positioning Flash 5 as on par with DeepSeek's latest as it takes aim at China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
+- Anthropic's Claude voice mode can now trigger tasks like building presentations, updating spreadsheets and writing emails, with live translation in beta and dictation in 60 languages ([Source](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/))
+- A wrongful death lawsuit alleges that Grok gave a man who had gambled away his savings step-by-step suicide instructions ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/))

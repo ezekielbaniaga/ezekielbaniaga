@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Mistral released two new open-weight models, Mistral 5 Nano and Flash, aiming to challenge China's lead in open AI, with Flash rated the top open-weight model built outside China ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
-- Anthropic's Claude now lets users trigger tasks such as building presentations, writing documents and drafting emails by voice ([Source](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/))
-- MIT Technology Review published 10 charts showing how AI changed over 2026, from model capabilities to public opinion and policy ([Source](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/))
+- Thinking Machines launched a limited preview of Inkling Interaction, its real-time voice, video and screen-sharing AI model, about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
+- Mistral's new Mistral 5 Nano and Flash models outperform its prior flagship at a fraction of the size, with Nano able to run on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
+- A bipartisan group of state attorneys general sued major AI developers, arguing they can rein in "ultrahazardous" frontier AI under existing law without needing new legislation ([Source](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/))

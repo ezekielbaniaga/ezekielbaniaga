@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI released GPT-Live-1.2, a full-duplex model that understands live video, so ChatGPT users can point their phone camera at something and ask about it ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
-- Mistral launched two new open-weight models, Nano and Flash 5, positioning Flash 5 as a match for DeepSeek's V4.1 Flash in a bid to challenge China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
-- Google unveiled Gemini Titanium, a restricted-access cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
+- OpenAI launched GPT-Live-1.2, a full-duplex voice model that can understand live video from a phone camera and is now the default voice-mode model for paid ChatGPT users ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- Google released Gemini Helium, a faster, more capable low-end multimodal model priced at $1.50/$7.50 per million tokens and generating 251 tokens per second, generally available across its developer, enterprise and consumer products ([Source](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second))
+- Mistral released two new open-weight models, Mistral Nano and Mistral Flash 5, in a bid to challenge China's dominance in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))

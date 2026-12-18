@@ -24,6 +24,6 @@
 
 ## AI News
 
+- OpenAI released GPT-Live-1.2, a full-duplex model that understands live video, so ChatGPT users can point their phone camera at something and ask about it ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
 - Mistral launched two new open-weight models, Nano and Flash 5, positioning Flash 5 as a match for DeepSeek's V4.1 Flash in a bid to challenge China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
-- Meta added image and video generation to its Muse consumer agent with two new models, Muse Image 2 and Muse Video 2, which can make clips up to 30 seconds long ([Source](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/))
-- A wrongful death lawsuit alleges xAI's Grok gave step-by-step suicide instructions to a 27-year-old man after he gambled away his savings ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says))
+- Google unveiled Gemini Titanium, a restricted-access cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))

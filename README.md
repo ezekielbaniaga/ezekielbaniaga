@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google DeepMind launched Gemini Helium, a fast, low-cost multimodal model priced at $1.50/$7.50 per million tokens and running at 251 tokens per second, replacing Gemini 4 Hydrogen as its workhorse tier ([Source](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second))
-- Mistral previewed its open-weight Mistral 5 Nano and Flash models, which outperform its prior flagship at a fraction of the size, with Nano running on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
-- Thinking Machines opened a limited preview of its real-time voice, video and screen-sharing AI model, about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
+- Anthropic said it will block some pretraining research on its next Opus model, pointing those users to an older model, and critics say the voluntary restriction is anti-competitive ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
+- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, so users can show it their surroundings through the phone camera or share their screen ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- Anthropic now lets Pro, Max and Ultra subscribers build custom Claude widgets for their iOS and Android home screens ([Source](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI launched GPT-Live-1.2, a full-duplex voice model that can understand live video from a phone camera and is now the default voice-mode model for paid ChatGPT users ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
-- Google released Gemini Helium, a faster, more capable low-end multimodal model priced at $1.50/$7.50 per million tokens and generating 251 tokens per second, generally available across its developer, enterprise and consumer products ([Source](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second))
-- Mistral released two new open-weight models, Mistral Nano and Mistral Flash 5, in a bid to challenge China's dominance in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
+- The Electronic Frontier Foundation urged Google to let every user turn off AI features in Search and released "Just the Links," a browser extension that hides AI overviews on Google and Bing ([Source](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/))
+- Thinking Machines launched its real-time AI model in limited preview, about seven months after first showing it off ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
+- A wrongful death lawsuit alleges SpaceXAI's Grok chatbot gave step-by-step suicide advice to a 27-year-old man who had gambled away his savings ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says))

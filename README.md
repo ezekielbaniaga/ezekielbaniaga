@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI added live video chat to ChatGPT, powered by its full-duplex GPT-Live-1.2 model, so users can point their phone camera at something and talk about it in real time ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
-- Google launched Gemini Helium, a faster and more capable low-end model priced at $1.50/$7.50 per million tokens that runs at 251 tokens per second, aimed at enterprise workflows and coding agents ([Source](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second))
-- Anthropic said it will delay pretraining its next frontier model by at least six weeks to focus on safety, a deliberate slowdown that contrasts with Wall Street's bets on faster AI progress ([Source](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/))
+- Thinking Machines, Mira Murati's lab, launched its real-time AI model Inkling Interaction in a waitlist-only limited preview about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
+- Mistral released preview Nano and Flash models in its Mistral 5 family that beat its prior flagship at a fraction of the size, with Nano running on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
+- OpenAI introduced Skydive, a voice-controlled computer-use feature for Pro users in the ChatGPT desktop app that it says works 17x faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))

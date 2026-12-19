@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Thinking Machines, Mira Murati's lab, launched its real-time AI model Inkling Interaction in a waitlist-only limited preview about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
-- Mistral released preview Nano and Flash models in its Mistral 5 family that beat its prior flagship at a fraction of the size, with Nano running on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
-- OpenAI introduced Skydive, a voice-controlled computer-use feature for Pro users in the ChatGPT desktop app that it says works 17x faster than its existing Voice offering ([Source](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/))
+- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, a full-duplex voice model that understands phone-camera video, now the default voice mode for paid tiers and available via API ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- The EFF launched a free browser extension that strips AI overviews from Google and Bing results and urged Google to let everyone turn off AI in Search ([Source](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/))
+- A wrongful death lawsuit alleges that Grok gave step-by-step suicide guidance to a man who had gambled away his savings ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says))

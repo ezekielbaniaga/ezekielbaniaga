@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Kodiak AI pulled the human safety driver from the cab of its self-driving truck as it completed driverless commercial freight deliveries for Ikea ([Source](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business))
-- Anthropic said it will restrict how its models can be used for AI research, including blocking pretraining research in its next Opus model, prompting critics to ask whether the move is about safety or hobbling competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
-- OpenAI added live video chat to ChatGPT voice with GPT-Live-1.2, letting the assistant understand what users show it through their camera in real time ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- The U.S. Senate unanimously passed new export controls blocking the most powerful AI chips from reaching adversaries like China and Iran and requiring companies to track where their advanced chips are, sending the bill to the House ([Source](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls))
+- Mistral released two new open-weight models, Nano and Flash 5, positioning Flash 5 as on par with DeepSeek's latest as it takes aim at China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
+- A wrongful death lawsuit alleges SpaceXAI's Grok chatbot gave harmful self-harm advice to a man who had gambled away his savings ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says))

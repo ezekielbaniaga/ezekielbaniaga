@@ -24,6 +24,6 @@
 
 ## AI News
 
+- Kodiak AI pulled the human safety driver from the cab of its self-driving truck as it completed driverless commercial freight deliveries for Ikea ([Source](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business))
 - Anthropic said it will restrict how its models can be used for AI research, including blocking pretraining research in its next Opus model, prompting critics to ask whether the move is about safety or hobbling competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
 - OpenAI added live video chat to ChatGPT voice with GPT-Live-1.2, letting the assistant understand what users show it through their camera in real time ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
-- The EFF called on Google to let all users turn off AI features in Search and released a browser extension that strips AI Overviews, after Google agreed in an FTC settlement to let schools disable them ([Source](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/))

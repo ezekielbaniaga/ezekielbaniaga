@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic said it will block some pretraining research on its next Opus model, pointing those users to an older model, and critics say the voluntary restriction is anti-competitive ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
-- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, so users can show it their surroundings through the phone camera or share their screen ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
-- Anthropic now lets Pro, Max and Ultra subscribers build custom Claude widgets for their iOS and Android home screens ([Source](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/))
+- Anthropic said it will block pretraining research on its next Opus model and wants government rules for frontier labs, while critics argue the restriction may be aimed at hobbling competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
+- OpenAI launched GPT-Live-1.2, a full-duplex model that brings live video chat to ChatGPT so users can show it their surroundings or share their screen ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- Google unveiled Gemini Titanium, a limited-release cybersecurity model that it says helped five outside research groups uncover more than 100 zero-day vulnerabilities in 48 hours ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))

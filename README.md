@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google DeepMind launched Gemini Helium, a faster low-end multimodal model priced at $1.50/$7.50 per million tokens that replaces Gemini 4 Hydrogen as its workhorse tier ([Source](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second))
-- Mistral released preview Mistral 5 Nano and Flash models that outperform its prior flagship at a fraction of the size, with Nano running on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
-- Thinking Machines opened a limited U.S. preview of Inkling Interaction, a real-time model that can listen and respond at the same time, about seven months after first showing it ([Source](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/))
+- Anthropic said its next Opus model will block help with AI pretraining research, prompting debate over whether the restriction is about safety or about hobbling competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
+- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, a full-duplex model that lets users show ChatGPT their surroundings through a phone camera ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- Lovable now lets users vibe-code and launch native iOS and Android apps, expanding beyond web applications ([Source](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps))

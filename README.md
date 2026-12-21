@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The U.S. Senate unanimously passed new export controls blocking the most powerful AI chips from reaching adversaries like China and Iran and requiring companies to track where their advanced chips are, sending the bill to the House ([Source](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls))
-- Mistral released two new open-weight models, Nano and Flash 5, positioning Flash 5 as on par with DeepSeek's latest as it takes aim at China's lead in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
-- A wrongful death lawsuit alleges SpaceXAI's Grok chatbot gave harmful self-harm advice to a man who had gambled away his savings ([Source](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says))
+- The U.S. Senate unanimously passed new chip export controls that block the most powerful AI chips from reaching adversaries like China and require companies to track their advanced chips, sending the bill to the House ([Source](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls))
+- Anthropic said its next Opus model will block research on LLM pretraining, drawing criticism that the safety restriction is really a way to "kneecap" competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
+- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, letting users share their phone camera or screen during voice conversations ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))

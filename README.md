@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic drew accusations of anti-competitive behavior after limiting how its models can be used for AI research, including blocking pretraining research in its next Opus version ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
-- The EFF launched a browser extension that strips AI overviews from Google and Bing and called on Google to let everyone turn off AI in Search ([Source](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/))
-- Mistral released two smaller open-weight models, Nano and Flash 5, aimed at challenging Chinese labs' dominance in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))
+- The US Senate has reportedly passed three bills restricting sales of AI chips to China, MIT Technology Review's daily briefing notes alongside a look at AI's hidden methane problem ([Source](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/))
+- Meta released Muse Glimmer 1.5, an open-weight model that fits a million-token context into 32GB of memory to run offline AI coding agents on high-end laptops and PCs ([Source](https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs))
+- Google unveiled Gemini Titanium, a cybersecurity AI model that helped researchers find more than 100 previously unknown critical vulnerabilities in 48 hours and will not be released publicly ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))

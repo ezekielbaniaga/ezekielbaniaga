@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, a full-duplex model that can understand video and lets users share their phone screen ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
-- Kodiak AI removed the human safety driver from the cab of its self-driving truck as it completed driverless commercial freight deliveries for Ikea ([Source](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business))
-- Adobe is rolling out a setting that lets Photoshop and Lightroom users turn off all generative AI features after complaints from photographers ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))
+- Anthropic drew accusations of anti-competitive behavior after limiting how its models can be used for AI research, including blocking pretraining research in its next Opus version ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
+- The EFF launched a browser extension that strips AI overviews from Google and Bing and called on Google to let everyone turn off AI in Search ([Source](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/))
+- Mistral released two smaller open-weight models, Nano and Flash 5, aimed at challenging Chinese labs' dominance in open AI ([Source](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/))

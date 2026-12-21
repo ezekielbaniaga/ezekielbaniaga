@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google DeepMind interpretability researcher Neel Nanda resigned over frontier pacing concerns, urging governments to make labs slow down, and is joining the safety evaluator METR ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))
-- Earendil released Pi Roam, an open-source agentic operating system for building, sharing and running AI agents ([Source](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/))
-- Anthropic said its next Opus model will block research on pretraining, prompting debate over whether the move is about safety or about kneecapping competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
+- Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with higher coding and legal benchmark scores and a new artifact for generating editable 3D models ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/))
+- OpenAI announced Voyager, an invitation-only program giving select enterprise and research partners access to GPT-Ada, a powerful model it has not released to the public ([Source](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/))
+- OpenAI released an updated cybersecurity model for vetted teams in its Daybreak Red program and said it is loosening some guardrails for security professionals ([Source](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/))

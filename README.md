@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The U.S. Senate unanimously passed new chip export controls that block the most powerful AI chips from reaching adversaries like China and require companies to track their advanced chips, sending the bill to the House ([Source](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls))
-- Anthropic said its next Opus model will block research on LLM pretraining, drawing criticism that the safety restriction is really a way to "kneecap" competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))
-- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, letting users share their phone camera or screen during voice conversations ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- The U.S. Senate unanimously passed new chip export controls that would block the most powerful AI chips from reaching China and Iran and require companies to track their advanced chips, sending the bill to the House ([Source](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/))
+- Meta released Muse Glimmer 1.5, an open-weight model that fits a million tokens of compressed context into 32GB of memory so AI coding agents can run offline on a MacBook Pro or high-end Windows PC ([Source](https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs))
+- An FAA whistleblower says the agency's AI rollout is leaving air traffic controllers "confused and frustrated" ([Source](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/))

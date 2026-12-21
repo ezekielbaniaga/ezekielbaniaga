@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The U.S. Senate unanimously passed new chip export controls that would block the most powerful AI chips from reaching China and Iran and require companies to track their advanced chips, sending the bill to the House ([Source](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/))
-- Meta released Muse Glimmer 1.5, an open-weight model that fits a million tokens of compressed context into 32GB of memory so AI coding agents can run offline on a MacBook Pro or high-end Windows PC ([Source](https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs))
-- An FAA whistleblower says the agency's AI rollout is leaving air traffic controllers "confused and frustrated" ([Source](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/))
+- In India, AI-powered astrology apps helped the category overtake dating apps in downloads for the first time this year ([Source](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/))
+- Mistral released open-weight previews of Mistral 5 Nano and Flash, smaller models that outperform its prior flagship, with Nano able to run on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
+- Sworn statements from former OpenAI and Anthropic researchers, filed in a state attorneys general lawsuit, allege the companies bent their own safety standards under competitive pressure ([Source](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/))

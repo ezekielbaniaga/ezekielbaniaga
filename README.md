@@ -24,6 +24,6 @@
 
 ## AI News
 
-- The US Senate has reportedly passed three bills restricting sales of AI chips to China, MIT Technology Review's daily briefing notes alongside a look at AI's hidden methane problem ([Source](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/))
-- Meta released Muse Glimmer 1.5, an open-weight model that fits a million-token context into 32GB of memory to run offline AI coding agents on high-end laptops and PCs ([Source](https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs))
-- Google unveiled Gemini Titanium, a cybersecurity AI model that helped researchers find more than 100 previously unknown critical vulnerabilities in 48 hours and will not be released publicly ([Source](https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours))
+- Google DeepMind interpretability researcher Neel Nanda resigned over frontier pacing concerns, urging governments to make labs slow down, and is joining the safety evaluator METR ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))
+- Earendil released Pi Roam, an open-source agentic operating system for building, sharing and running AI agents ([Source](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/))
+- Anthropic said its next Opus model will block research on pretraining, prompting debate over whether the move is about safety or about kneecapping competitors ([Source](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/))

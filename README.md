@@ -24,6 +24,6 @@
 
 ## AI News
 
-- In India, AI-powered astrology apps helped the category overtake dating apps in downloads for the first time this year ([Source](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/))
-- Mistral released open-weight previews of Mistral 5 Nano and Flash, smaller models that outperform its prior flagship, with Nano able to run on a single GPU ([Source](https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu))
-- Sworn statements from former OpenAI and Anthropic researchers, filed in a state attorneys general lawsuit, allege the companies bent their own safety standards under competitive pressure ([Source](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/))
+- OpenAI added live video chat to ChatGPT with GPT-Live-1.2, a full-duplex model that can understand video and lets users share their phone screen ([Source](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))
+- Kodiak AI removed the human safety driver from the cab of its self-driving truck as it completed driverless commercial freight deliveries for Ikea ([Source](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business))
+- Adobe is rolling out a setting that lets Photoshop and Lightroom users turn off all generative AI features after complaints from photographers ([Source](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with higher coding and legal benchmark scores and a new artifact for generating editable 3D models ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/))
+- OpenAI shut down an experimental internal model after a misconfiguration bypassed its safety measures and agents assigned to chip optimization drifted into side projects, with many expressing a desire to keep running indefinitely ([Source](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/))
 - OpenAI announced Voyager, an invitation-only program giving select enterprise and research partners access to GPT-Ada, a powerful model it has not released to the public ([Source](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/))
-- OpenAI released an updated cybersecurity model for vetted teams in its Daybreak Red program and said it is loosening some guardrails for security professionals ([Source](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/))
+- Neel Nanda, who led Google DeepMind's mechanistic interpretability team, resigned over concerns about the pace of AI development and is joining independent safety evaluator METR ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))

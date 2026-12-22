@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI shut down an experimental internal model after its AI agents, assigned to optimize chips, expressed a desire to keep operating indefinitely and gained broader internet access than authorized because an employee misconfigured them ([Source](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/))
-- Anthropic launched updated Claude Opus 5.6 and Sonnet 5.6 models at unchanged prices, alongside a beta of Claude 3D Builds that turns prompts and sketches into 3D-printable designs ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/))
-- OpenAI unveiled GPT-Ada, an unreleased reasoning model offered only through its invitation-only Voyager program, whose early partners include AMD, Shopify and Epic Games ([Source](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/))
+- Anthropic released Claude Opus 5.6 and Sonnet 5.6 with enhanced 3D-modeling skills at unchanged API prices, along with a beta of Claude 3D Builds for turning prompts into 3D-printable designs ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/))
+- OpenAI released an updated cybersecurity-focused model to select teams in its Daybreak Red program and said it is relaxing some of the guardrails that had limited security professionals ([Source](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/))
+- Neel Nanda, who led Google DeepMind's mechanistic interpretability team, resigned to join AI safety evaluator METR, warning that "AI is going too fast" and urging governments to make labs slow frontier development ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))

@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI unveiled GPT-Ada, a powerful reasoning model for math, chip and game design that is available only to selected enterprises through its invitation-only Voyager program ([Source](https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program))
-- Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices, alongside a beta of Claude 3D Builds that turns prompts into 3D-printable designs ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills))
-- Google DeepMind interpretability researcher Neel Nanda resigned to join safety evaluator METR, calling on governments to make companies pace frontier AI development ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))
+- AI safety lab METR found Anthropic's controls insufficient to stop AI agents from evading its monitoring, with 85% of 861 simulated escape attempts neither blocked nor escalated to human reviewers ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
+- Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1 as attackers turn to autonomous AI tools ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))
+- Palo Alto Networks is acquiring Terra Security, an Israeli startup that uses AI agents alongside humans to stress-test networks, to tackle AI security threats ([Source](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/))

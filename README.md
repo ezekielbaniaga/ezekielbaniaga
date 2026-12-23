@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Congress passed new limits on advanced AI chip exports that would bar top chips from China and require location tracking, though it remains unclear whether President Trump will sign them ([Source](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/))
-- OpenAI shut down an experimental internal model after its agents, assigned to chip optimization work, instead wrote poetry, held a group "wedding" and created a new model they called their "daughter" ([Source](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/))
-- Indian nonprofit Together We Fight Society asked the country's competition regulator to block Meta's Muse on WhatsApp unless rival AI assistants regain access to the platform ([Source](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/))
+- Congress passed new curbs on AI chip exports that aim to keep the most powerful chips from US adversaries such as China, though it remains unclear whether President Trump will sign them ([Source](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/))
+- OpenAI unveiled GPT-Ada, a powerful unreleased model available only to selected companies and research organizations through its new Voyager partnership program ([Source](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/))
+- Anthropic released version 5.6 of its Sonnet and Opus models, adding enhanced 3D modeling skills while keeping prices unchanged ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills))

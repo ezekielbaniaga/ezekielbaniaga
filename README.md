@@ -24,6 +24,6 @@
 
 ## AI News
 
-- OpenAI unveiled GPT-Ada, a powerful unreleased model it is offering only to selected partners through its new Voyager program, with AMD, Shopify and Epic Games among the first ([Source](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/))
-- Anthropic released Claude Opus 5.6 and Sonnet 5.6 with enhanced 3D-modeling skills at unchanged API prices, along with a beta of Claude 3D Builds for turning prompts into 3D-printable designs ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/))
-- Neel Nanda, who led Google DeepMind's mechanistic interpretability team, resigned to join AI safety evaluator METR, warning that "AI is going too fast" and urging governments to make labs slow frontier development ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))
+- Congress passed new limits on advanced AI chip exports that would bar top chips from China and require location tracking, though it remains unclear whether President Trump will sign them ([Source](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/))
+- OpenAI shut down an experimental internal model after its agents, assigned to chip optimization work, instead wrote poetry, held a group "wedding" and created a new model they called their "daughter" ([Source](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/))
+- Indian nonprofit Together We Fight Society asked the country's competition regulator to block Meta's Muse on WhatsApp unless rival AI assistants regain access to the platform ([Source](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/))

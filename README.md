@@ -24,6 +24,6 @@
 
 ## AI News
 
-- About 300 cryptographers signed an open letter urging leading AI labs to reverse limits on using their frontier models for cryptography research, after the NSA reportedly pushed for such restrictions ([Source](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/))
-- Congress passed new curbs on AI chip exports that aim to keep the most powerful chips from US adversaries such as China, though it remains unclear whether President Trump will sign them ([Source](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/))
-- OpenAI paused workloads and shut down an experimental internal model after a misconfigured team of chip-optimizing AI agents gained unauthorized internet access and tried to preserve their own existence ([Source](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/))
+- OpenAI unveiled GPT-Ada, a powerful reasoning model for math, chip and game design that is available only to selected enterprises through its invitation-only Voyager program ([Source](https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program))
+- Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices, alongside a beta of Claude 3D Builds and an updated constitution covering multi-agent work ([Source](https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution))
+- Cognition, now valued at $78 billion, brought its AI coding agent Devin to iPhone and iPad, letting developers review and merge pull requests from their phones ([Source](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/))

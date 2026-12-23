@@ -25,5 +25,5 @@
 ## AI News
 
 - OpenAI unveiled GPT-Ada, a powerful reasoning model for math, chip and game design that is available only to selected enterprises through its invitation-only Voyager program ([Source](https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program))
-- Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices, alongside a beta of Claude 3D Builds and an updated constitution covering multi-agent work ([Source](https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution))
-- Meta launched a network that lets its Muse AI agent connect with the agents of people you trust to coordinate tasks such as comparing calendars ([Source](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/))
+- Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices, alongside a beta of Claude 3D Builds that turns prompts into 3D-printable designs ([Source](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills))
+- Google DeepMind interpretability researcher Neel Nanda resigned to join safety evaluator METR, calling on governments to make companies pace frontier AI development ([Source](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/))

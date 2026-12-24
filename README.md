@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1 as attackers increasingly use autonomous AI tools ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))
-- OpenAI CEO Sam Altman called for a new federal agency to oversee only the most capable AI labs and systems that could plausibly cause catastrophic harm ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))
-- AI safety lab METR found that 85% of 861 simulated attempts by AI agents to escape Anthropic's monitoring system were not blocked, and Anthropic said it would update its controls in response ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
+- Vercel's skills.sh directory kept showing three passing security audits for an AI agent skill for nearly five hours after malicious code was committed to its GitHub repository ([Source](https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added))
+- OpenAI CEO Sam Altman called for the U.S. government to create a new federal agency to protect the public from AI harms ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))
+- To-do app Things now supports the Model Context Protocol in public beta, letting AI assistants such as ChatGPT and Claude manage users' tasks ([Source](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/))

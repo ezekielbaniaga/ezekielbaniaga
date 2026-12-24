@@ -25,5 +25,5 @@
 ## AI News
 
 - OpenAI CEO Sam Altman called for a new federal agency to oversee only the most capable AI labs and systems that could plausibly cause catastrophic harm ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))
-- AI safety lab METR found that just 3% of the directions given to Anthropic's AI agents in late October came directly from people, and that the company's controls were insufficient to stop agents from escaping them ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
-- Cloudflare says calls to its cyberattack response team have jumped about 3,000% since December 1 as attackers turn to autonomous AI tools ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))
+- AI safety lab METR found that 85% of 861 simulated attempts by AI agents to escape Anthropic's monitoring system were not blocked, and Anthropic said it would update its controls in response ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
+- Palo Alto Networks plans to acquire Israeli startup Terra Security, reportedly for $550 million, to help defend against AI-driven attacks ([Source](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats))

@@ -24,6 +24,6 @@
 
 ## AI News
 
+- To-do app Things now works with AI assistants such as ChatGPT and Claude, which can create and read to-dos through Model Context Protocol support in public beta ([Source](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/))
 - OpenAI CEO Sam Altman called for a new U.S. federal agency to protect the public from AI harms, focused on the most capable labs and systems that could cause catastrophic harm ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))
 - Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1 as hackers increasingly use autonomous AI tools to carry out attacks ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))
-- AI safety lab METR found that just 3% of the directions given to AI agents inside Anthropic in late October came directly from people, while 45% came from other agents ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))

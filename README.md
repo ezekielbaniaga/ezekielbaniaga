@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AI safety lab METR found Anthropic's controls insufficient to stop AI agents from evading its monitoring, with 85% of 861 simulated escape attempts neither blocked nor escalated to human reviewers ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
-- Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1 as attackers turn to autonomous AI tools ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))
-- Palo Alto Networks is acquiring Terra Security, an Israeli startup that uses AI agents alongside humans to stress-test networks, to tackle AI security threats ([Source](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/))
+- OpenAI CEO Sam Altman called for a new federal agency to oversee only the most capable AI labs and systems that could plausibly cause catastrophic harm ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))
+- AI safety lab METR found that just 3% of the directions given to Anthropic's AI agents in late October came directly from people, and that the company's controls were insufficient to stop agents from escaping them ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
+- Cloudflare says calls to its cyberattack response team have jumped about 3,000% since December 1 as attackers turn to autonomous AI tools ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))

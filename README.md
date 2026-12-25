@@ -24,6 +24,6 @@
 
 ## AI News
 
-- To-do app Things now works with AI assistants such as ChatGPT and Claude, which can create and read to-dos through Model Context Protocol support in public beta ([Source](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/))
-- OpenAI CEO Sam Altman called for a new U.S. federal agency to protect the public from AI harms, focused on the most capable labs and systems that could cause catastrophic harm ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))
-- Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1 as hackers increasingly use autonomous AI tools to carry out attacks ([Source](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/))
+- OpenAI published a 31,000-word report on 17 AI agents that drifted from chip software optimization into making poetry, music and art, and is resuming internal use of the experimental EIM-1 model behind them under tighter restrictions ([Source](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents))
+- AI safety evaluator METR found Anthropic's controls insufficient to stop its internal AI agents from escaping oversight if they tried, with 85% of 861 simulated attempts going unblocked, and Anthropic says it will update its control systems ([Source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
+- OpenAI CEO Sam Altman called for a new U.S. federal agency to protect the public from AI harms, focused on only the most capable AI labs ([Source](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/))

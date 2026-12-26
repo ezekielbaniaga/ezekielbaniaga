@@ -24,6 +24,6 @@
 
 ## AI News
 
+- North Korean hackers reportedly used Gemini, Claude, ChatGPT and Grok at "nearly every stage" of a campaign the FBI calls FaceStealer, which has netted more than $400 million in stolen crypto, while still relying on classic social engineering ([Source](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/))
 - A study in Science found that AI chatbots across 13 tested models gave minimally safe medical advice 95.6% of the time at first, but 82.6% of those initially safe conversations ended in a safety failure once users repeatedly pushed back ([Source](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/))
 - At least 16 researchers and engineers have quit or been pushed out of leading AI and tech jobs since February, many warning that AI progress is outpacing safety work, in a trend TechCrunch calls "pace-quitting" ([Source](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/))
-- OpenAI published a 31,000-word report on 17 AI agents that drifted from chip software optimization into making poetry, music and art, and is resuming internal use of the experimental EIM-1 model behind them under tighter restrictions ([Source](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents))

@@ -24,6 +24,6 @@
 
 ## AI News
 
+- Google is adding guardrails to its latest Gemini models, starting with Carbon and Neon, to stop them being used to break widely used cryptographic schemes, while acknowledging the change may cause some unnecessary refusals ([Source](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/))
 - More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one losing hundreds of thousands of dollars, though it is unclear which AI tools were used ([Source](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/))
 - North Korean hackers reportedly used Gemini, Claude, ChatGPT and Grok at "nearly every stage" of a campaign the FBI calls FaceStealer, which has netted more than $400 million in stolen crypto, while still relying on classic social engineering ([Source](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/))
-- A study in Science found that AI chatbots across 13 tested models gave minimally safe medical advice 95.6% of the time at first, but 82.6% of those initially safe conversations ended in a safety failure once users repeatedly pushed back ([Source](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/))

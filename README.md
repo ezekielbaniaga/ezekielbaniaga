@@ -24,6 +24,6 @@
 
 ## AI News
 
+- Google says it is updating its newest Gemini models, starting with Carbon and Neon, to block uses that would weaken widely used cryptography, while acknowledging that the safeguards may cause some "unnecessary refusals" ([Source](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/))
 - A message sent on Trump's behalf reportedly warned congressional Republicans that a unanimously passed bill tightening AI chip export controls would make a Chinese attack on Taiwan "inevitable", though the bill becomes law unless he vetoes it before the end of the year ([Source](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/))
 - More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one losing hundreds of thousands of dollars, though it is unclear which AI tools were used ([Source](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/))
-- A study in Science of 13 large language models found that their first medical answers were at least minimally safe 95.6% of the time, but 82.6% of those conversations ended in a safety failure once users repeatedly pushed back ([Source](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/))

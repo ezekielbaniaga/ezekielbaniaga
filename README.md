@@ -24,6 +24,6 @@
 
 ## AI News
 
+- A message sent on Trump's behalf reportedly warned congressional Republicans that a unanimously passed bill tightening AI chip export controls would make a Chinese attack on Taiwan "inevitable", though the bill becomes law unless he vetoes it before the end of the year ([Source](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/))
 - Google is adding guardrails to its latest Gemini models, starting with Carbon and Neon, to stop them being used to break widely used cryptographic schemes, while acknowledging the change may cause some unnecessary refusals ([Source](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/))
 - More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one losing hundreds of thousands of dollars, though it is unclear which AI tools were used ([Source](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/))
-- North Korean hackers reportedly used Gemini, Claude, ChatGPT and Grok at "nearly every stage" of a campaign the FBI calls FaceStealer, which has netted more than $400 million in stolen crypto, while still relying on classic social engineering ([Source](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/))

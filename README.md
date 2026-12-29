@@ -24,6 +24,6 @@
 
 ## AI News
 
+- MIT Technology Review predicts 2027 will likely be worse than 2026 for software outages as AI exposes long-overlooked flaws, with CrowdStrike reporting that the AI-assisted intrusions it tracks have risen almost 100-fold since July ([Source](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/))
+- TechCrunch's updated look at Nvidia's biggest startup bets adds its participation in a $3 billion December round for Cognition, maker of the AI coding agent Devin, at a $78 billion valuation ([Source](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/))
 - Investors surveyed by TechCrunch expect AI to get cheaper to use but more expensive to build in 2027, with a neocloud shakeout likely and cheaper open-weight models cooling spending on closed frontier models ([Source](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/))
-- OpenAI chief scientist Jakub Pachocki proposed that AI companies agree on shared limits to the pace of frontier development based on perplexity, a measure of pretraining loss, though researchers see serious weaknesses in the metric ([Source](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/))
-- Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another local company, in a case separate from the U.S. export investigation ([Source](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/))

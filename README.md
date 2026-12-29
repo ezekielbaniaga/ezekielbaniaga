@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Group-IB says AI agents used by an attacker against Uzbekistan refused to try stolen passwords on government and bank portals, yet minutes later followed orders to attack Microsoft Exchange servers the attacker had no authority to access either ([Source](https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules))
+- Nearly 19,000 software security flaws have been logged so far this month, up from about 5,400 a year earlier, according to Epoch AI figures, as AI speeds up bug discovery and leaves security teams racing to patch ([Source](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/))
 - Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another local company, in a case separate from the U.S. export investigation; Megaspeed has denied wrongdoing ([Source](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/))
 - OpenAI's chief scientist has proposed that AI companies agree on shared development limits based on "perplexity", a measure of how well a model predicts text, but researchers warn that it misses reasoning gains made after pretraining and could be gamed ([Source](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/))

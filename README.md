@@ -24,6 +24,6 @@
 
 ## AI News
 
+- Investors surveyed by TechCrunch expect AI to get cheaper to use but more expensive to build in 2027, with a neocloud shakeout likely and cheaper open-weight models cooling spending on closed frontier models ([Source](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/))
+- OpenAI chief scientist Jakub Pachocki proposed that AI companies agree on shared limits to the pace of frontier development based on perplexity, a measure of pretraining loss, though researchers see serious weaknesses in the metric ([Source](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/))
 - Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another local company, in a case separate from the U.S. export investigation ([Source](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/))
-- A chip export control bill passed unanimously by both the House and Senate will become law unless President Trump vetoes it before the end of the year, after a message to congressional Republicans warned it would make an attack on Taiwan "inevitable" ([Source](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/))
-- Google is adding guardrails to its newest Gemini models, starting with Carbon and Neon, to stop them being used to weaken widely used cryptography, and says the limits should affect only a small number of very specific requests ([Source](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/))

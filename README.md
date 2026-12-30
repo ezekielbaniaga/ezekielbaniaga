@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Google said an attacker copied Gemini 4 Hydrogen and Carbon code from a standalone cloud test environment on December 24 and 25 by exploiting a vulnerability involving an employee credential, and has not said whether model weights were also taken ([Source](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours))
-- Meta chief AI officer Alexandr Wang told startup founders in private remarks reported by The New York Times that AI will outperform people at building businesses, a contrast with the company's sunnier public message ([Source](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/))
-- Nvidia took part in 139 investment deals in 2026, according to PitchBook data, including AI coding startup Cognition's $3 billion December round at a $78 billion valuation ([Source](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/))
+- Google said an attacker copied Gemini 4 Hydrogen and Carbon code from a standalone cloud test environment on December 24 and 25, and it has not said whether model weights were also taken ([Source](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours))
+- Investors expect AI to get cheaper to use but costlier to build in 2027, as Ramp data shows token consumption up 89% since summer while the average price paid per token fell 47% ([Source](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/))
+- MIT Technology Review predicts that 2027 will bring more outages from rushed software patches, AI tools exposing overlooked critical infrastructure, and growing deepfake scams ([Source](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/))

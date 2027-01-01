@@ -24,6 +24,6 @@
 
 ## AI News
 
+- Alphabet disclosed that an attacker copied code for two Gemini 4 versions, Hydrogen and Carbon, from a standalone cloud test environment on December 24 and 25, and Google has not said whether model weights were taken ([Source](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours))
+- AI is producing math that even experts find strange, with top mathematicians saying they don't yet fully understand the method OpenAI's agents used in their claimed proof of the Riemann hypothesis ([Source](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/))
 - Threads, Instagram, Bluesky and TikTok are among the social apps rolling out tools, some of them AI-powered, that let people shape their own recommendation algorithms ([Source](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/))
-- Six robotics-related startups in defense, space and transportation went public through SPAC mergers in 2026, the most since 2021, with more deals pending from companies such as May Mobility and PlusAI ([Source](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/))
-- TechCrunch published a running list of AI projects and startups that didn't make it, including Character.ai, which went bankrupt in October, and Mem, which is due to shut down on January 15 ([Source](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/))

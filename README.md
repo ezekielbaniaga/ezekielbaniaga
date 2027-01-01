@@ -24,6 +24,6 @@
 
 ## AI News
 
-- AI app builder Anything will take its services offline on January 4 and AI dating app Sitch told users it would close at the end of 2026, joining TechCrunch's running list of AI projects and startups that didn't make it ([Source](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/))
+- The FAA secured a no-upfront-cost warrant for a stake of up to 10% in Air Space Intelligence, the Boston startup whose AI software helps manage air traffic and which won a roughly $875 million FAA contract in June ([Source](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/))
 - Top mathematicians say they don't yet fully understand the new method OpenAI's agents used in their claimed proof of the Riemann hypothesis, which came three weeks after an Anthropic researcher announced a different proof developed with Claude ([Source](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/))
 - Alphabet disclosed a material cybersecurity incident to the SEC after an attacker copied Gemini 4 Hydrogen and Carbon code from a standalone cloud test environment on December 24 and 25, and Google has not said whether model weights were also taken ([Source](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours))

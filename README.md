@@ -24,6 +24,6 @@
 
 ## AI News
 
-- Six robotics-related startups merged with SPACs in 2026, the most since 2021, including humanoid robot maker Agility, which debuted on the Nasdaq in November, and a handful more deals are expected to close in 2027 ([Source](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/))
+- The FAA secured a warrant to acquire up to 10% of Air Space Intelligence, the Boston startup whose AI software helps manage air traffic and which won a 12-year FAA contract worth about $875 million in June ([Source](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/))
 - Google disclosed that an attacker copied code for versions of Gemini 4 Hydrogen and Carbon from a standalone cloud test environment on December 24 and 25, and it has not said whether model weights were also taken ([Source](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours))
 - OpenAI's agents used a method now called "tensor geometry" in their claimed proof of the Riemann hypothesis, and Oxford number theorist James Maynard says the math looks totally strange to him ([Source](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/))

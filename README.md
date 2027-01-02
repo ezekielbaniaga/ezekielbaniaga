@@ -24,6 +24,6 @@
 
 ## AI News
 
+- The FAA secured a warrant for up to 10% of Air Space Intelligence, a Boston company whose AI software helps manage air traffic and which won a roughly $875 million FAA contract in June, without paying anything up front ([Source](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/))
 - Six robotics-related startups in defense, space and transportation went public through SPAC mergers in 2026, the most since 2021, and others including robotaxi developer May Mobility and self-driving truck developer PlusAI have deals pending ([Source](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/))
-- OpenAI plans to retire ChatGPT Classic, the traditional version of its chatbot, on January 30, 2027, according to TechCrunch's running list of discontinued AI projects and startups ([Source](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/))
 - Google disclosed that an attacker copied code for versions of Gemini 4 Hydrogen and Carbon from a standalone cloud test environment on December 24 and 25, and it has not said whether model weights were also taken ([Source](https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours))
